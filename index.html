@@ -1,0 +1,1120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fernhill Camera Sorter</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230f120f%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%278%27 fill=%27%23ff3b30%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oxanium:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style id="fs-page-css">
+html,body{margin:0;min-height:100%;background:#0f120f;color:#e9f0e4;color-scheme:dark}
+#fs-root{min-height:100vh;display:flex;flex-direction:column}
+#fs-root>.fs-app{flex:1}
+</style>
+<style id="fs-css">
+/* Fernhill Camera Sorter · every class starts with fs- (the video kit renders this view inside its own page). */
+.fs-app{
+  --fs-night:#0f120f;--fs-panel:#141814;--fs-panel2:#1a201a;--fs-panel3:#222a22;--fs-line:#2d372d;--fs-line2:#3c493c;
+  --fs-white:#e9f0e4;--fs-dim:#a8b9a4;--fs-ir:#9db39a;--fs-orange:#ff7a1a;--fs-orange-d:#c85a0c;--fs-field:#f1e6b0;
+  --fs-rec:#ff3b30;--fs-ok:#5fd17a;--fs-moss:#3f6b3a;--fs-ink:#1b1208;
+  --fs-fd:'Oxanium','Inter',system-ui,sans-serif;--fs-fb:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --fs-fm:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  container-type:inline-size;container-name:fs;
+  position:relative;box-sizing:border-box;min-height:100%;display:flex;flex-direction:column;
+  background:radial-gradient(120% 80% at 50% 0%,#151a15 0%,var(--fs-night) 60%);color:var(--fs-white);
+  font-family:var(--fs-fb);font-size:17px;line-height:1.45;text-align:left;-webkit-font-smoothing:antialiased;
+}
+.fs-app *,.fs-app *::before,.fs-app *::after{box-sizing:border-box}
+.fs-app p{margin:0}
+.fs-app h1,.fs-app h2,.fs-app h3{margin:0;font-family:var(--fs-fd);font-weight:700;letter-spacing:.01em;line-height:1.15}
+.fs-app img{display:block;max-width:none}
+.fs-app button{font-family:var(--fs-fb);font-size:17px;color:inherit;cursor:pointer;margin:0}
+.fs-app button:focus-visible,.fs-app textarea:focus-visible{outline:3px solid var(--fs-field);outline-offset:2px}
+.fs-app kbd{font-family:var(--fs-fm);font-size:13px;font-weight:600;line-height:1;display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0 6px;border-radius:5px;border:1px solid var(--fs-line2);border-bottom-width:2px;background:#0f130f;color:var(--fs-dim)}
+
+/* ---------- top bar ---------- */
+.fs-top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;padding:10px 24px;background:#0b0e0b;border-bottom:1px solid var(--fs-line)}
+.fs-brand{display:flex;align-items:center;gap:12px;min-width:0}
+.fs-brand-dot{width:12px;height:12px;border-radius:50%;background:var(--fs-rec);box-shadow:0 0 10px rgba(255,59,48,.7);flex:none}
+.fs-brand-t{display:flex;flex-direction:column;line-height:1.1}
+.fs-brand-t b{font-family:var(--fs-fd);font-weight:800;font-size:18px;letter-spacing:.04em;text-transform:uppercase}
+.fs-brand-t span{font-size:14px;color:var(--fs-dim)}
+.fs-nav{display:flex;gap:4px;flex-wrap:wrap}
+.fs-tab{min-height:44px;padding:0 14px;border:0;border-radius:8px;background:transparent;font-weight:600;color:var(--fs-dim)}
+.fs-tab:hover{background:var(--fs-panel2);color:var(--fs-white)}
+.fs-tab.is-on{color:var(--fs-white);box-shadow:inset 0 -3px 0 var(--fs-orange)}
+.fs-tab-g{display:inline-flex;align-items:center;gap:8px}
+.fs-tab-g svg{width:20px;height:20px}
+.fs-right{margin-left:auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.fs-prog{display:flex;flex-direction:column;gap:5px;min-width:150px}
+.fs-prog-t{font-size:15px;color:var(--fs-dim);white-space:nowrap}
+.fs-prog-t b{color:var(--fs-white);font-family:var(--fs-fd);font-size:17px}
+.fs-bar{height:6px;border-radius:3px;background:var(--fs-panel3);overflow:hidden}
+.fs-bar i{display:block;height:100%;background:var(--fs-orange);border-radius:3px}
+.fs-lion{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 14px;border:2px dashed var(--fs-orange);border-radius:10px;font-family:var(--fs-fd);white-space:nowrap}
+.fs-lion-k{font-weight:800;font-size:15px;letter-spacing:.08em;color:var(--fs-orange)}
+.fs-lion-v{font-weight:600;font-size:16px;color:var(--fs-field)}
+.fs-lion.is-found{border-style:solid;border-color:var(--fs-ok);background:rgba(95,209,122,.12)}
+.fs-lion.is-found .fs-lion-k{color:var(--fs-ok)}
+.fs-lion.is-found .fs-lion-v{color:var(--fs-ok);font-weight:800;letter-spacing:.08em}
+
+/* ---------- common ---------- */
+.fs-main{flex:1;width:100%;max-width:1480px;margin:0 auto;padding:20px 24px 28px}
+.fs-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:10px;background:var(--fs-orange);color:var(--fs-ink);font-family:var(--fs-fd);font-weight:800;font-size:19px;letter-spacing:.03em}
+.fs-btn:hover{background:#ff8f3d}
+.fs-btn kbd{background:rgba(0,0,0,.18);border-color:rgba(0,0,0,.35);color:var(--fs-ink)}
+.fs-btn[disabled]{background:var(--fs-panel3);color:var(--fs-dim);cursor:default}
+.fs-btn2{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border:2px solid var(--fs-line2);border-radius:10px;background:var(--fs-panel2);font-weight:600;font-size:17px}
+.fs-btn2:hover{border-color:var(--fs-orange)}
+.fs-btn2[disabled]{opacity:.5;cursor:default}
+.fs-h1{font-size:32px}
+.fs-kick{font-family:var(--fs-fd);font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--fs-orange)}
+.fs-lead{font-size:19px;color:var(--fs-white);max-width:62ch}
+.fs-muted{color:var(--fs-dim)}
+.fs-note{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:10px;border:1px solid rgba(95,209,122,.5);background:rgba(95,209,122,.1);font-weight:600}
+.fs-note.is-warn{border-color:rgba(241,230,176,.5);background:rgba(241,230,176,.08)}
+.fs-note svg{width:24px;height:24px;flex:none}
+.fs-field{color:var(--fs-field)}
+
+/* ---------- start ---------- */
+.fs-start{display:flex;flex-direction:column;gap:20px}
+.fs-start-a{display:flex;flex-direction:column;gap:10px}
+.fs-start-a .fs-h1{font-size:40px}
+.fs-st3{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;counter-reset:fs}
+.fs-st3 li{counter-increment:fs;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:var(--fs-panel2);border:1px solid var(--fs-line);font-family:var(--fs-fd);font-weight:700;font-size:18px;line-height:1.25}
+.fs-st3 li::before{content:counter(fs);flex:none;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--fs-orange);color:var(--fs-ink);font-family:var(--fs-fd);font-weight:800;font-size:19px}
+.fs-start-go{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.fs-sw{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:10px;border:1px dashed var(--fs-line2);font-size:16px}
+.fs-sw b{font-family:var(--fs-fd);font-size:17px}
+.fs-sw-row,.fs-sw-out{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.fs-sw-in{flex:1;min-width:180px;min-height:46px;padding:0 12px;border-radius:9px;border:1px solid var(--fs-line2);background:#0b0e0b;color:var(--fs-white);font-family:var(--fs-fm);font-size:15px}
+.fs-sw .fs-btn2{min-height:46px;font-size:16px}
+.fs-sw .fs-btn2.is-armed{border-color:var(--fs-orange);background:rgba(255,122,26,.16)}
+.fs-start .fs-sw{flex-direction:row;align-items:center;flex-wrap:wrap;gap:10px 14px}
+.fs-start .fs-sw-load{flex:1 1 420px}
+.fs-start .fs-sw-out,.fs-start .fs-sw>span{flex-basis:100%}
+.fs-ok{color:var(--fs-ok)}
+.fs-map{border-radius:12px;overflow:hidden;border:1px solid var(--fs-line);background:#0b0e0b}
+.fs-map svg{display:block;width:100%;height:auto}
+
+/* ---------- cameras ---------- */
+.fs-cams{display:flex;flex-direction:column;gap:18px}
+.fs-cams-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.fs-cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fs-cam{display:flex;flex-direction:column;gap:12px;padding:18px;border-radius:12px;background:var(--fs-panel2);border:2px solid var(--fs-line)}
+.fs-cam.is-open{border-color:var(--fs-orange)}
+.fs-cam.is-done{border-color:rgba(95,209,122,.55)}
+.fs-cam.is-lock{opacity:.62}
+.fs-cam-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.fs-cam-n{font-family:var(--fs-fd);font-weight:800;font-size:24px;letter-spacing:.04em}
+.fs-cam-s{font-family:var(--fs-fd);font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:6px;background:var(--fs-panel3);color:var(--fs-dim)}
+.fs-cam.is-open .fs-cam-s{background:var(--fs-orange);color:var(--fs-ink)}
+.fs-cam.is-done .fs-cam-s{background:var(--fs-ok);color:#0b1a0e}
+.fs-cam-line{font-size:16px;color:var(--fs-dim)}
+.fs-cam-line b{color:var(--fs-white)}
+.fs-cam .fs-btn,.fs-cam .fs-btn2{align-self:flex-start}
+
+/* ---------- sorting ---------- */
+.fs-sort{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:22px;align-items:start}
+.fs-view{display:flex;flex-direction:column;gap:0;min-width:0}
+.fs-photo-w{width:100%;max-width:max(420px,calc((var(--fs-vh,100vh) - 205px) * 1.4486));margin:0 auto}
+.fs-photo{position:relative;width:100%;overflow:hidden;background:#000;border-radius:10px 10px 0 0;border:1px solid var(--fs-line2);border-bottom:0}
+.fs-sprite{position:absolute;top:0;left:0;height:100%;user-select:none;-webkit-user-drag:none}
+.fs-ring{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.fs-ring .fs-r1{fill:none;stroke:rgba(0,0,0,.55);stroke-width:8}
+.fs-ring .fs-r2{fill:none;stroke:var(--fs-orange);stroke-width:4.5}
+.fs-ring ellipse{vector-effect:non-scaling-stroke}
+.fs-ringchip{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:8px;padding:5px 10px;border-radius:7px;background:rgba(0,0,0,.72);color:var(--fs-field);font-size:15px;font-weight:600;pointer-events:none}
+.fs-ringchip i{width:24px;height:15px;border:3px solid var(--fs-orange);border-radius:50%;flex:none}
+.fs-rtag{position:absolute;transform:translate(-50%,-100%);padding:3px 9px;border-radius:6px;background:var(--fs-orange);color:var(--fs-ink);font-family:var(--fs-fd);font-weight:800;font-size:14px;letter-spacing:.05em;white-space:nowrap;pointer-events:none}
+.fs-stamp{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:#000;border:1px solid var(--fs-line2);border-top:0;border-radius:0 0 10px 10px;font-family:var(--fs-fd);font-weight:700;font-size:17px;letter-spacing:.06em;color:var(--fs-white)}
+.fs-stamp-r{color:var(--fs-dim);font-weight:600;white-space:nowrap}
+.fs-ctl{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding-top:10px}
+.fs-arrow{width:52px;height:48px;border-radius:10px;border:2px solid var(--fs-line2);background:var(--fs-panel2);display:inline-flex;align-items:center;justify-content:center}
+.fs-arrow:hover{border-color:var(--fs-orange)}
+.fs-arrow svg{width:22px;height:22px}
+.fs-dots{display:flex;gap:4px}
+.fs-dot{width:44px;height:44px;border:0;background:transparent;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.fs-dot i{width:16px;height:16px;border-radius:50%;border:2px solid var(--fs-dim);display:block}
+.fs-dot.is-on i{background:var(--fs-orange);border-color:var(--fs-orange)}
+.fs-fcount{font-size:16px;color:var(--fs-dim);min-width:110px;text-align:center}
+.fs-play{min-height:48px;padding:0 14px;border-radius:10px;border:2px solid var(--fs-line2);background:var(--fs-panel2);display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.fs-play svg{width:18px;height:18px}
+.fs-play.is-on{border-color:var(--fs-orange)}
+.fs-side{display:flex;flex-direction:column;gap:10px;min-width:0}
+.fs-ask{display:flex;flex-direction:column;gap:2px}
+.fs-ask h2{font-size:23px}
+.fs-ask span{font-size:15px;color:var(--fs-dim)}
+.fs-choices{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.fs-ch{display:flex;align-items:center;gap:10px;min-height:48px;padding:4px 8px 4px 4px;border-radius:9px;border:2px solid var(--fs-line);background:var(--fs-panel2);text-align:left;font-weight:600;font-size:16.5px;line-height:1.15}
+.fs-ch:hover{border-color:var(--fs-orange);background:var(--fs-panel3)}
+.fs-ch.is-wide{grid-column:1/-1}
+.fs-ch-img{width:54px;height:40px;border-radius:6px;flex:none;object-fit:cover;background:#000;overflow:hidden}
+.fs-ch-img svg{width:100%;height:100%;display:block}
+.fs-ch span{flex:1;min-width:0}
+.fs-ch kbd{flex:none}
+.fs-ch.is-pick{border-color:var(--fs-orange)}
+.fs-guidebtn{align-self:stretch}
+
+/* feedback */
+.fs-fb{display:flex;flex-direction:column;gap:14px;padding:18px;border-radius:12px;background:var(--fs-panel2);border:2px solid var(--fs-line2)}
+.fs-fb.is-ok{border-color:rgba(95,209,122,.7)}
+.fs-fb.is-bad{border-color:rgba(255,59,48,.7)}
+.fs-fb-head{display:flex;align-items:center;gap:14px;font-family:var(--fs-fd);font-weight:800;font-size:25px;line-height:1.15}
+.fs-fb-icon{width:46px;height:46px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center}
+.fs-fb-icon svg{width:26px;height:26px}
+.fs-fb.is-ok .fs-fb-icon{background:var(--fs-ok);color:#0b1a0e}
+.fs-fb.is-bad .fs-fb-icon{background:var(--fs-rec);color:#fff}
+.fs-fb.is-hard{border-color:rgba(255,190,60,.75)}
+.fs-fb.is-hard .fs-fb-icon{background:#ffbe3c;color:#1a1305}
+.fs-fb-you{font-size:17px;color:var(--fs-dim)}
+.fs-fb-you b{color:var(--fs-white)}
+.fs-fb-card{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:start;padding:12px;border-radius:10px;background:var(--fs-panel);border:1px solid var(--fs-line)}
+.fs-fb-card .fs-gimg{width:150px;height:112px}
+.fs-fb-card b{font-family:var(--fs-fd);font-size:19px;display:block;margin-bottom:4px}
+.fs-fb-card p{font-size:16.5px}
+.fs-fb-ring{display:flex;gap:10px;align-items:center;font-size:16px;color:var(--fs-field)}
+.fs-fb-ring i{width:30px;height:20px;border:3px solid var(--fs-orange);border-radius:50%;flex:none}
+.fs-fb .fs-btn{align-self:stretch;min-height:56px}
+.fs-fb.is-fixed{border-color:rgba(95,209,122,.7)}
+.fs-fb.is-fixed .fs-fb-icon{background:var(--fs-ok);color:#0b1a0e}
+.fs-fb.is-compact{padding:12px 14px;gap:8px}
+.fs-fb.is-compact .fs-fb-head{font-size:21px;gap:10px}
+.fs-fb.is-compact .fs-fb-icon{width:36px;height:36px}
+.fs-fb.is-compact .fs-fb-icon svg{width:20px;height:20px}
+.fs-fb-clue{font-size:16px}
+.fs-fb-fix{font-size:17px;font-weight:600;color:var(--fs-field)}
+.fs-side>.fs-btn{align-self:stretch;min-height:52px}
+.fs-choices.is-fixing .fs-ch{opacity:.55;min-height:44px}
+.fs-choices.is-fixing .fs-ch-img{height:36px}
+.fs-choices.is-fixing .fs-ch.is-fix{opacity:1;border-color:var(--fs-orange);box-shadow:0 0 0 3px rgba(255,122,26,.5);background:var(--fs-panel3)}
+.fs-choices.is-fixing .fs-ch.is-wrong{border-color:rgba(255,59,48,.7)}
+.fs-live .fs-choices.is-fixing .fs-ch.is-fix{animation:fs-pulse 1.1s ease-in-out infinite}
+@keyframes fs-pulse{0%,100%{box-shadow:0 0 0 3px rgba(255,122,26,.55)}50%{box-shadow:0 0 0 8px rgba(255,122,26,.12)}}
+.fs-gimg{border-radius:8px;object-fit:cover;background:#000;overflow:hidden;flex:none}
+.fs-gimg svg{width:100%;height:100%;display:block}
+
+/* ---------- overlays ---------- */
+.fs-over{position:absolute;inset:0;z-index:40;display:flex;align-items:flex-start;justify-content:center;padding:28px 20px;background:rgba(6,8,6,.82);overflow:auto}
+.fs-live .fs-over{position:fixed}
+.fs-guide{position:absolute;top:0;right:0;bottom:0;z-index:35;width:min(480px,100%);display:flex;flex-direction:column;background:#111611;border-left:2px solid var(--fs-orange);box-shadow:-20px 0 40px rgba(0,0,0,.5)}
+.fs-live .fs-guide{position:fixed}
+.fs-guide-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--fs-line)}
+.fs-guide-h h2{font-size:24px}
+.fs-x{width:48px;height:48px;border-radius:10px;border:2px solid var(--fs-line2);background:var(--fs-panel2);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.fs-x:hover{border-color:var(--fs-orange)}
+.fs-x svg{width:20px;height:20px}
+.fs-guide-b{flex:1;overflow:auto;padding:14px 18px 24px;display:flex;flex-direction:column;gap:10px}
+.fs-guide-b>p{font-size:16px;color:var(--fs-dim)}
+.fs-gi{display:flex;flex-direction:column;gap:8px;padding:10px;border-radius:10px;background:var(--fs-panel2);border:1px solid var(--fs-line)}
+.fs-gi-pics{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fs-gi-pics figure{margin:0;position:relative}
+.fs-gi-pics .fs-gimg{display:block;width:100%;height:auto;aspect-ratio:4/3}
+.fs-gi-pics figcaption{position:absolute;left:6px;top:6px;padding:1px 7px;border-radius:5px;background:rgba(0,0,0,.72);color:var(--fs-white);font-size:13px;font-weight:700}
+.fs-gi b{font-family:var(--fs-fd);font-size:18px;display:flex;align-items:center;gap:8px;margin-bottom:3px}
+.fs-gi p{font-size:16px;line-height:1.4}
+.fs-gi small{display:block;margin-top:4px;font-size:14px;color:var(--fs-dim)}
+
+/* lion card */
+.fs-lc{width:min(1240px,100%);display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:center;padding:22px;border-radius:16px;background:#0b0e0b;border:3px solid var(--fs-orange);box-shadow:0 0 60px rgba(255,122,26,.25)}
+.fs-lc-photo{position:relative;width:100%;overflow:hidden;border-radius:10px;background:#000}
+.fs-lc-photo img{position:absolute;top:0;height:auto}
+.fs-lc-text{display:flex;flex-direction:column;gap:14px}
+.fs-app .fs-lc-tag{font-family:var(--fs-fd);font-weight:800;font-size:30px;letter-spacing:.03em;line-height:1.2}
+.fs-lc-big{color:var(--fs-orange)}
+.fs-lc-where{color:var(--fs-white)}
+.fs-lc p{font-size:19px}
+.fs-lc .fs-lc-write{color:var(--fs-field);font-weight:700}
+.fs-lc .fs-btn{align-self:flex-start}
+
+/* ---------- visits ---------- */
+.fs-visits{display:flex;flex-direction:column;gap:16px}
+.fs-rules{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fs-rule{padding:14px 16px;border-radius:10px;background:var(--fs-panel2);border:1px solid var(--fs-line);font-size:16.5px}
+.fs-rule b{font-family:var(--fs-fd);font-size:17px;color:var(--fs-field);display:block;margin-bottom:2px}
+.fs-copyrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.fs-table{width:100%;border-collapse:separate;border-spacing:0;font-size:16.5px}
+.fs-table th{position:sticky;top:0;text-align:left;font-family:var(--fs-fd);font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--fs-dim);background:#0b0e0b;padding:10px 12px;border-bottom:2px solid var(--fs-line2)}
+.fs-table td{padding:6px 12px;border-bottom:1px solid var(--fs-line);vertical-align:middle;height:56px}
+.fs-table tr:nth-child(even) td{background:rgba(255,255,255,.018)}
+.fs-table td.fs-num{font-family:var(--fs-fd);font-weight:700}
+.fs-pet{color:var(--fs-field)}
+.fs-table .fs-btn2{min-height:44px;padding:0 14px;font-size:16px;white-space:nowrap}
+.fs-tsv{width:100%;min-height:110px;padding:10px 12px;border-radius:10px;border:1px solid var(--fs-line2);background:#0b0e0b;color:var(--fs-white);font-family:var(--fs-fm);font-size:14px;line-height:1.4;resize:vertical;white-space:pre;overflow:auto}
+.fs-fallback{display:flex;flex-direction:column;gap:8px;padding:14px 16px;border-radius:10px;border:1px dashed var(--fs-line2)}
+.fs-fallback.is-hot{border-color:var(--fs-orange);border-style:solid}
+
+/* visit card */
+.fs-vc{width:min(980px,100%);display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:16px;background:#0b0e0b;border:2px solid var(--fs-line2)}
+.fs-vc-h{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.fs-vc-h h2{font-size:26px}
+.fs-cap{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;padding:12px 16px;border-radius:10px;background:var(--fs-field);color:var(--fs-ink)}
+.fs-cap-t{display:flex;flex-direction:column;gap:2px}
+.fs-cap small{font-size:15px;font-weight:600}
+.fs-cap b{font-family:var(--fs-fd);font-size:24px;font-weight:800;letter-spacing:.02em}
+.fs-cap .fs-btn2{background:var(--fs-ink);color:var(--fs-field);border-color:var(--fs-ink)}
+.fs-capline{font-size:17px;color:var(--fs-dim)}
+.fs-capline b{color:var(--fs-field);font-family:var(--fs-fd);font-weight:700}
+.fs-cliphead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.fs-clipn{font-family:var(--fs-fd);font-weight:700;font-size:19px;padding:6px 12px;border-radius:8px;background:var(--fs-panel3)}
+.fs-clipn.is-ok{background:rgba(95,209,122,.16);color:var(--fs-ok)}
+.fs-strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;max-height:min(46vh,380px);overflow:auto;padding:2px 4px 2px 2px}
+.fs-th{position:relative;display:block;width:100%;aspect-ratio:1014/700;padding:0;border-radius:8px;background-color:#000;background-repeat:no-repeat;border:3px solid var(--fs-line);cursor:pointer}
+.fs-th:hover{border-color:var(--fs-dim)}
+.fs-th.is-on{border-color:var(--fs-orange);box-shadow:0 0 0 2px rgba(255,122,26,.35)}
+.fs-th span{position:absolute;left:4px;bottom:4px;padding:1px 6px;border-radius:4px;background:rgba(0,0,0,.72);color:var(--fs-white);font-size:13px;font-family:var(--fs-fm)}
+.fs-th b{position:absolute;right:5px;top:5px;min-width:30px;height:30px;padding:0 6px;border-radius:15px;display:flex;align-items:center;justify-content:center;background:var(--fs-orange);color:var(--fs-ink);font-family:var(--fs-fd);font-weight:800;font-size:17px}
+.fs-th i{position:absolute;right:6px;top:6px;width:26px;height:26px;border-radius:50%;border:2px solid rgba(255,255,255,.85);background:rgba(0,0,0,.35)}
+.fs-vc-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+
+/* ---------- finish ---------- */
+.fs-fin{display:flex;flex-direction:column;align-items:flex-start;gap:18px;max-width:820px}
+.fs-score{font-family:var(--fs-fd);font-weight:700;font-size:28px;line-height:1.25}
+.fs-code{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 22px;border-radius:14px;background:#0b0e0b;border:3px solid var(--fs-orange)}
+.fs-code-v{font-family:var(--fs-fd);font-weight:800;font-size:44px;letter-spacing:.06em;color:var(--fs-orange);user-select:all;-webkit-user-select:all}
+
+/* ---------- footer ---------- */
+.fs-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 24px 18px;border-top:1px solid var(--fs-line);font-size:14px;color:var(--fs-dim)}
+.fs-foot p{max-width:80ch}
+.fs-reset{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.fs-reset .fs-btn2{min-height:44px;font-size:15px}
+.fs-reset .fs-btn2.is-armed{border-color:var(--fs-rec);background:rgba(255,59,48,.16);color:#fff}
+.fs-load{flex:1;display:flex;align-items:center;justify-content:center;padding:60px 20px;font-family:var(--fs-fd);font-size:22px;color:var(--fs-dim)}
+
+/* ---------- motion (live page only) ---------- */
+.fs-live .fs-ring ellipse{transform-box:fill-box;transform-origin:center;animation:fs-ringin .45s ease-out both}
+.fs-live .fs-fb{animation:fs-up .25s ease-out both}
+.fs-live .fs-lc{animation:fs-pop .4s ease-out both}
+@keyframes fs-ringin{from{opacity:0;transform:scale(1.35)}to{opacity:1;transform:scale(1)}}
+@keyframes fs-up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fs-pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fs-live .fs-ring ellipse,.fs-live .fs-fb,.fs-live .fs-lc,.fs-live .fs-choices.is-fixing .fs-ch.is-fix{animation:none}}
+@media (hover:none){.fs-ch kbd,.fs-btn kbd{display:none}}
+
+/* ---------- narrower containers ---------- */
+@container fs (max-width:1180px){
+  .fs-sort{grid-template-columns:minmax(0,1fr) 400px;gap:18px}
+  .fs-ch{font-size:16px}
+}
+@container fs (max-width:980px){
+  .fs-st3{grid-template-columns:1fr}
+  .fs-cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fs-sort{grid-template-columns:1fr}
+  .fs-photo-w{max-width:100%}
+  .fs-rules{grid-template-columns:1fr}
+  .fs-lc{grid-template-columns:1fr}
+}
+@container fs (max-width:700px){
+  .fs-top{position:static;padding:8px 12px;gap:8px 12px}
+  .fs-right{margin-left:0;width:100%;justify-content:space-between;gap:10px}
+  .fs-nav{width:100%}
+  .fs-tab{padding:0 10px;font-size:16px}
+  .fs-main{padding:14px 12px 22px}
+  .fs-start-a .fs-h1{font-size:30px}
+  .fs-h1{font-size:26px}
+  .fs-cgrid{grid-template-columns:1fr}
+  .fs-ch kbd,.fs-btn kbd{display:none}
+  .fs-ch-img{width:50px;height:38px}
+  .fs-ch{font-size:15.5px;gap:8px}
+  .fs-stamp{font-size:14px;padding:7px 10px}
+  .fs-fb-card{grid-template-columns:110px 1fr}
+  .fs-fb-card .fs-gimg{width:110px;height:82px}
+  .fs-fb-head{font-size:21px}
+  .fs-lc{padding:14px}
+  .fs-app .fs-lc-tag{font-size:23px}
+  .fs-lc p{font-size:17px}
+  .fs-code-v{font-size:32px}
+  .fs-foot{padding:12px}
+  .fs-table thead{display:none}
+  .fs-table,.fs-table tbody{display:block}
+  .fs-table tr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding:10px 4px;border-bottom:1px solid var(--fs-line)}
+  .fs-table td{display:block;height:auto;padding:0;border:0;background:none!important}
+  .fs-table td[data-l]::before{content:attr(data-l) ' ';color:var(--fs-dim);font-size:14px}
+  .fs-table td.fs-c-s{flex-basis:100%}
+  .fs-vc{padding:14px}
+  .fs-cap b{font-size:19px}
+  .fs-strip{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+}
+@container fs (max-width:420px){
+  .fs-choices{grid-template-columns:1fr 1fr;gap:6px}
+  .fs-ch-img{width:44px;height:33px}
+  .fs-ch{font-size:15px;min-height:50px}
+  .fs-lion{padding:4px 8px;gap:6px}
+  .fs-lion-k{font-size:12px;letter-spacing:.05em}
+  .fs-lion-v{font-size:13px}
+  .fs-prog{min-width:0}
+  .fs-prog-t{font-size:14px}
+  .fs-stamp-r{display:none}
+  .fs-tab{padding:0 8px;font-size:15px}
+}
+</style>
+</head>
+<body>
+<div id="fs-root"></div>
+<script id="fs-js">
+/* Fernhill Camera Sorter · the practice app for the Find the Mountain Lion Challenge.
+   One file of logic shared by this page and the mission videos:
+     LS.setData(manifest)       -> loads photos/manifest.json (the page does this; returns the derived data, also window.SORTER_DATA)
+     LS.init()                  -> a fresh state
+     LS.reduce(state, action)   -> the next state (pure; never touches the page, storage or the clock)
+     LS.view(state, opts)       -> the page's markup for that state (pure). opts.base = the photos folder (default 'photos/'),
+                                   opts.live = the live page (fixed overlays + motion); leave it off for still renders.
+                                   Still renders: include <style id="fs-css">, put the markup in a box with position:relative and
+                                   set --fs-vh on it to the box height (the photo sizes itself from it; the live page uses 100vh). */
+  /* Actions: go{screen} · open{cam,idx?} · pick{key} (a wrong first pick then waits for pick{the experts' answer}) · next ·
+     frame{i} · step{d} · play{on?} · tick · guide{open?} · closeLion · visit{v|null} · clip{v:'<id>:<frame>'} · note{note} ·
+     arm{on} · reset{force?} · codeIn{v} · loadCode{code} (twice) · fill{cams|count, wrong?} (videos and tests only).
+   Everything stays in the student's own browser. Nothing is sent anywhere. */
+(function (G) {
+  'use strict';
+  const VERSION = 1;
+  const KEY = 'fernhill-sorter-v1';
+  const SALT = 'fernhill-2026';
+  const B32 = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+
+  /* The choices, in button order. key = the experts' answer name in the manifest. */
+  const ANIMALS = [
+    { key: 'Nothing', label: 'Nothing in it', slug: 'nothing', k: '0', clue: 'The experts found no animal in any photo. Wind, sun or a falling leaf can set off the sensor.' },
+    { key: 'Coyote', slug: 'coyote', k: '1', clue: 'The size of a medium dog, with long legs and a long pointed nose. Grey-brown, with a bushy tail that hangs low.' },
+    { key: 'Bobcat', slug: 'bobcat', k: '2', clue: 'About twice the size of a house cat. Spots on its legs, pointed tips of fur on its ears, and a short tail that looks cut off.' },
+    { key: 'Mountain lion', slug: 'mountain-lion', k: '3', clue: 'Much bigger than a bobcat, tan all over, with a long thick tail with a dark tip. Many wear a GPS collar.' },
+    { key: 'Fox', slug: 'fox', k: '4', clue: 'The size of a house cat, with short legs and big pointed ears. A thick bushy tail almost as long as its body. At night its eyes shine bright.' },
+    { key: 'Deer', slug: 'deer', k: '5', clue: 'Long thin legs and a long neck, much taller than a coyote. Close to the camera you may see only its legs.' },
+    { key: 'Raccoon', slug: 'raccoon', k: '6', clue: 'A black mask across its eyes and rings on a bushy tail. Walks hunched over.' },
+    { key: 'Opossum', slug: 'opossum', k: '7', clue: 'A white pointed face and a bare tail like a rat’s. About the size of a house cat.' },
+    { key: 'Skunk', slug: 'skunk', k: '8', clue: 'Black with white stripes down its back and a big bushy tail. Waddles.' },
+    { key: 'Rabbit', slug: 'rabbit', k: '9', clue: 'Long ears, a round body and a short white tail. Often sits still or hops.' },
+    { key: 'Squirrel', slug: 'squirrel', k: 'S', clue: 'Smaller than a rabbit, with short ears and a long bushy tail. Out in daylight.' },
+    { key: 'Mouse or rat', slug: 'mouse-or-rat', k: 'M', clue: 'Tiny and low to the ground, with a thin tail. At night often just a small shape with shining eyes.' },
+    { key: 'Bird', slug: 'bird', k: 'B', clue: 'Wings and a beak. Walks or hops on two legs.' },
+    { key: 'House cat', slug: 'house-cat', k: 'H', clue: 'Smaller than a bobcat, with a long thin tail. Any color, even all black.' },
+    { key: 'Dog', slug: 'dog', k: 'D', clue: 'Any size or color. Many hold their tails up, and many wear a collar.' },
+  ];
+  /* Field guide photos (app/photos/guide/, sources in research/guide-photos.json): other Caltech cameras, never one of the 151 triggers. */
+  const PICS = { nothing: [['nothing', 'Day']], coyote: [['coyote', 'Day'], ['coyote-night', 'Night']], bobcat: [['bobcat', 'Day'], ['bobcat-night', 'Night']],
+    'mountain-lion': [['mountain-lion', 'Day'], ['mountain-lion-night', 'Night']], fox: [['fox', 'Day'], ['fox-night', 'Night']], deer: [['deer', 'Day'], ['deer-night', 'Night']],
+    raccoon: [['raccoon', 'Day'], ['raccoon-night', 'Night']], opossum: [['opossum', 'Night'], ['opossum-night', 'Night']], skunk: [['skunk', 'Night'], ['skunk-night', 'Night']],
+    rabbit: [['rabbit', 'Day'], ['rabbit-night', 'Night']], squirrel: [['squirrel', 'Day']], 'mouse-or-rat': [['mouse-or-rat', 'Night']], bird: [['bird', 'Day']],
+    'house-cat': [['house-cat', 'Day'], ['house-cat-night', 'Night']], dog: [['dog', 'Day'], ['dog-night', 'Night']] };
+  /* Look-alike pairs: the clue the fix-it card shows when the first pick was the other animal (same words as Mission 2). */
+  const LOOK = [
+    ['Coyote', 'Dog', 'A coyote\u2019s bushy tail hangs low, and many dogs hold their tails up. Many dogs also wear a collar.'],
+    ['Coyote', 'Fox', 'A coyote looks like a skinny dog, with long legs and a bushy tail that hangs low. A fox is smaller, about the size of a house cat, with short legs and a thick tail almost as long as its body.'],
+    ['Bobcat', 'House cat', 'A bobcat has spots on its legs, little pointed tips of fur on its ears, and a short tail that looks cut off. A house cat\u2019s tail is long.'],
+    ['Bobcat', 'Mountain lion', 'A mountain lion is much bigger than a bobcat and tan all over, with a long thick tail. A bobcat\u2019s tail is short and looks cut off.'],
+    ['Opossum', 'Raccoon', 'An opossum has a white, pointed face and a bare tail like a rat\u2019s. A raccoon has a black mask across its eyes and rings on a bushy tail.'],
+    ['Rabbit', 'Squirrel', 'A rabbit has long ears and a short white tail. A squirrel has short ears and a long bushy tail.'],
+    ['Mouse or rat', 'Squirrel', 'A squirrel has a big bushy tail and is out in daylight. A mouse or rat is tiny, with a thin tail, and is often out at night.'],
+    ['Fox', 'House cat', 'A fox has a pointed nose, big pointed ears and a thick bushy tail. A house cat has a round face and a thin tail.'],
+    ['Skunk', 'House cat', 'A skunk is black with white stripes down its back and a big bushy tail, and it waddles. A house cat has a thin tail.'],
+    ['Skunk', 'Raccoon', 'A skunk is black with white stripes down its back. A raccoon is grey, with a black mask and rings on its tail.']];
+  const lookTip = (a, b) => { const r = LOOK.find(x => (x[0] === a && x[1] === b) || (x[0] === b && x[1] === a)); return r ? r[2] : ''; };
+  /* Triggers where the animal is too dark, too small or too cut off to name for sure, even brightened and zoomed (checked by eye, Dec 6, 2026).
+     Any first pick on one of these counts as right; the student still logs the experts' answer. */
+  const HARD = new Set(['c1_01', 'c1_02', 'c1_08', 'c1_10', 'c1_11', 'c1_13', 'c1_17', 'c1_21', 'c1_22', 'c1_26', 'c2_09', 'c2_16', 'c3_03', 'c3_06', 'c3_23',
+    'c5_01', 'c5_03', 'c5_05', 'c5_08', 'c5_11', 'c5_12', 'c5_13', 'c5_22', 'c5_24', 'c5_26', 'c5_29', 'c6_14', 'c6_21', 'c6_32']);
+  const A = {}; ANIMALS.forEach(a => { a.label = a.label || a.key; a.pics = PICS[a.slug] || [[a.slug, 'Day']]; A[a.key] = a; });
+  const KEYMAP = {}; ANIMALS.forEach(a => { KEYMAP[a.k.toLowerCase()] = a.key; });
+  const PETS = { 'House cat': 1, 'Dog': 1 };
+  const LION = 'Mountain lion';
+  const LION_SHOT = { id: 'c4_07', frame: 0, collar: [790, 102, 36, 54] };   // the found card's photo; collar ring in frame pixels
+  const CLIP_MIN = 2, CLIP_MAX = 6;
+
+  /* ---------- data ---------- */
+  let D = null;
+  function setData(m) {
+    const triggers = [], byId = {};
+    const cams = m.cameras.slice().sort((a, b) => a.n - b.n).map(c => {
+      const list = c.triggers.slice().sort((a, b) => a.order - b.order);
+      return { n: c.n, triggers: list.map((t, i) => { const x = Object.assign({}, t, { cam: c.n, idx: i, of: list.length }); triggers.push(x); byId[x.id] = x; return x; }) };
+    });
+    const visits = m.visits.slice().sort((a, b) => a.visit - b.visit);
+    const visitTrig = {}; triggers.forEach(t => { if (t.visit != null) (visitTrig[t.visit] = visitTrig[t.visit] || []).push(t.id); });
+    const camTrig = {}; cams.forEach(c => { camTrig[c.n] = c.triggers.map(t => t.id); });
+    D = { manifest: m, cams, triggers, byId, visits, visitTrig, camTrig, total: triggers.length, animals: ANIMALS };
+    G.SORTER_DATA = D;
+    return D;
+  }
+
+  /* ---------- helpers (pure) ---------- */
+  const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const camOf = (n) => D.cams.find(c => c.n === n);
+  // s.picks[id] = the student's FIRST pick (the score counts these); s.fixed[id] = true once a wrong first pick was fixed.
+  const isDone = (s, id) => !!s.picks[id] && (s.picks[id] === D.byId[id].answer || !!(s.fixed && s.fixed[id]));
+  const needsFix = (s, id) => !!s.picks[id] && !isDone(s, id);
+  const sortedIn = (s, n) => D.camTrig[n].filter(id => isDone(s, id)).length;
+  const camDone = (s, n) => sortedIn(s, n) === D.camTrig[n].length;
+  const camOpen = (s, n) => n === D.cams[0].n || camDone(s, n - 1);
+  const nSorted = s => D.triggers.filter(t => isDone(s, t.id)).length;
+  const firstRight = (s, id) => !!s.picks[id] && (s.picks[id] === D.byId[id].answer || HARD.has(id));
+  const nMatch = s => D.triggers.filter(t => firstRight(s, t.id)).length;
+  const camMatch = (s, n) => D.camTrig[n].filter(id => firstRight(s, id)).length;
+  const allDone = s => nSorted(s) === D.total;
+  const cur = s => { const c = camOf(s.cam); return c ? c.triggers[s.idx] : null; };
+  const firstOpenIdx = (s, n) => { const ids = D.camTrig[n]; const i = ids.findIndex(id => !isDone(s, id)); return i < 0 ? 0 : i; };
+  function bestFrame(t) {
+    let best = -1, area = 0;
+    (t.boxes || []).forEach((bx, fi) => bx.forEach(b => { const a = b[3] * b[4]; if (a > area) { area = a; best = fi; } }));
+    return best;
+  }
+  const visitDone = (s, v) => (D.visitTrig[v.visit] || []).every(id => isDone(s, id));
+  const shownVisits = s => D.visits.filter(v => visitDone(s, v));
+  const kindOf = v => v.kind || (PETS[v.animal] ? 'Pet' : 'Wild');
+  function tsv(s) {
+    const rows = [['Visit', 'Camera', 'Day', 'Time', 'Animal', 'Wild or pet', 'Triggers'].join('\t')];
+    shownVisits(s).forEach(v => rows.push([v.visit, 'Camera ' + v.camera, v.day, v.time, v.animal, kindOf(v), v.triggers].join('\t')));
+    return rows.join('\n');
+  }
+  const caption = v => `${v.animal} · Camera ${v.camera} · Day ${v.day} · ${v.time}`;
+  const slugify = x => String(x).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const zipName = v => `fernhill-${slugify(v.animal)}-camera${v.camera}-day${v.day}-${String(v.time).toLowerCase().replace(/[^0-9apm]/g, '')}.zip`;
+  function fnv(str) { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i) & 0xff; h = Math.imul(h, 0x01000193) >>> 0; } return h >>> 0; }
+  function scoreCode(pct) {
+    let h = fnv(pct + '|' + SALT) % 1048576, out = '';
+    for (let i = 0; i < 4; i++) { out = B32[h % 32] + out; h = Math.floor(h / 32); }
+    return `LION-${pct}-${out}`;
+  }
+  const pctOf = s => Math.round(100 * nMatch(s) / D.total);
+
+  /* Progress code (switching computers): one symbol per trigger in camera order, 0 = no pick, 1 = right first time,
+     2-16 = wrong first pick (animal 0-14) and fixed, 17-31 = wrong and not fixed yet. Runs of rights are packed as
+     pairs <count of rights 0-31><next symbol>; the code is FS1-<pairs>-<2-char check>. */
+  function progressCode(s) {
+    const sym = D.triggers.map(t => { const p = s.picks[t.id]; if (!p) return 0; if (p === t.answer) return 1;
+      const i = ANIMALS.findIndex(a => a.key === p); return (s.fixed && s.fixed[t.id] ? 2 : 17) + i; });
+    while (sym.length && sym[sym.length - 1] === 0) sym.pop();
+    let body = '', run = 0;
+    sym.forEach(x => { if (x === 1 && run < 31) { run++; return; } body += B32[run] + B32[x]; run = 0; });
+    if (run) body += B32[run] + B32[0];
+    const h = fnv(body + '|' + SALT) % 1024;
+    return `FS1-${body || '00'}-${B32[h >> 5]}${B32[h & 31]}`;
+  }
+  function readProgressCode(code) {
+    const c = String(code || '').toUpperCase().replace(/\s+/g, '').replace(/O/g, '0').replace(/[IL]/g, '1');
+    const m = c.match(/^FS1-([0-9A-Z]*)-([0-9A-Z]{2})$/);
+    if (!m || m[1].length % 2) return null;
+    const h = fnv(m[1] + '|' + SALT) % 1024;
+    if (m[2] !== B32[h >> 5] + B32[h & 31]) return null;
+    const sym = [];
+    for (let i = 0; i < m[1].length; i += 2) { const n = B32.indexOf(m[1][i]), x = B32.indexOf(m[1][i + 1]); if (n < 0 || x < 0) return null; for (let k = 0; k < n; k++) sym.push(1); if (x) sym.push(x); }
+    if (sym.length > D.total) return null;
+    const picks = {}, fixed = {};
+    for (let i = 0; i < sym.length; i++) { const t = D.triggers[i], x = sym[i]; if (!x) continue;
+      if (x === 1) picks[t.id] = t.answer; else { const a = ANIMALS[(x >= 17 ? x - 17 : x - 2)]; if (!a || a.key === t.answer) return null; picks[t.id] = a.key; if (x < 17) fixed[t.id] = true; } }
+    return { picks, fixed };
+  }
+
+  /* ---------- state ---------- */
+  function init() {
+    return { v: VERSION, screen: 'start', cam: 1, idx: 0, frame: 0, playing: false, picks: {}, fixed: {}, lion: false,
+      lionCard: false, guide: false, visit: null, clip: [], armed: false, note: null, loadArmed: null };
+  }
+  const PERSIST = ['v', 'screen', 'cam', 'idx', 'picks', 'fixed', 'lion'];
+  function persistable(s) { const o = {}; PERSIST.forEach(k => { o[k] = s[k]; }); return o; }
+  function restore(raw) {
+    let s = init();
+    try {
+      const o = typeof raw === 'string' ? JSON.parse(raw) : raw;
+      if (!o || o.v !== VERSION) return s;
+      const picks = {}, fixed = {};
+      Object.keys(o.picks || {}).forEach(id => { if (D.byId[id] && A[o.picks[id]]) picks[id] = o.picks[id]; });
+      Object.keys(o.fixed || {}).forEach(id => { if (picks[id] && o.fixed[id]) fixed[id] = true; });
+      s = Object.assign(s, { picks, fixed, lion: D.triggers.some(t => t.answer === LION && picks[t.id]) });
+      if (['start', 'cameras', 'visits', 'finish'].includes(o.screen)) s.screen = o.screen;
+      if (o.screen === 'sort' && camOf(o.cam) && camOpen(s, o.cam)) {
+        s.screen = 'sort'; s.cam = o.cam;
+        s.idx = Math.max(0, Math.min(camOf(o.cam).triggers.length - 1, o.idx | 0));
+        enter(s, s.cam, s.idx);
+      }
+    } catch (e) { return init(); }
+    return s;
+  }
+  function enter(s, n, idx) {
+    s.screen = 'sort'; s.cam = n; s.idx = idx;
+    const t = cur(s); const picked = t && s.picks[t.id];
+    const bf = picked ? bestFrame(t) : -1;
+    s.frame = bf < 0 ? 0 : bf; s.playing = !!t && !picked && t.frames > 1;
+    return s;
+  }
+
+  /* ---------- reducer (pure) ---------- */
+  function reduce(s0, a) {
+    if (!D || !a) return s0;
+    const s = Object.assign({}, s0);
+    const keepNote = a.type === 'tick' || a.type === 'note' || a.type === 'codeIn';
+    if (!keepNote) s.note = null;
+    if (a.type !== 'arm' && a.type !== 'tick' && a.type !== 'reset') s.armed = false;
+    if (a.type !== 'loadCode' && a.type !== 'tick' && a.type !== 'codeIn') s.loadArmed = null;
+    const t = s.screen === 'sort' ? cur(s) : null;
+    switch (a.type) {
+      case 'go': {
+        const scr = a.screen;
+        if (scr === 'sort') { const n = camOpen(s, s.cam) ? s.cam : 1; return enter(s, n, firstOpenIdx(s, n)); }
+        if (['start', 'cameras', 'visits', 'finish'].includes(scr)) { s.screen = scr; s.playing = false; s.guide = false; s.visit = null; }
+        return s;
+      }
+      case 'open': {
+        const n = +a.cam; if (!camOf(n) || !camOpen(s, n)) return s0;
+        s.guide = false; s.visit = null;
+        return enter(s, n, a.idx != null ? Math.max(0, Math.min(D.camTrig[n].length - 1, a.idx | 0)) : firstOpenIdx(s, n));
+      }
+      case 'pick': {
+        if (!t || !A[a.key] || s.lionCard) return s0;
+        if (needsFix(s, t.id)) {   // the fix-it step: only the experts' answer is accepted
+          if (a.key !== t.answer) { s.note = { kind: 'fixhint', key: a.key }; return s; }
+          s.fixed = Object.assign({}, s.fixed, { [t.id]: true }); return s;
+        }
+        if (s.picks[t.id]) return s0;
+        s.picks = Object.assign({}, s.picks, { [t.id]: a.key });
+        s.playing = false;
+        const bf = bestFrame(t); if (bf >= 0) s.frame = bf;
+        if (t.answer === LION && !s.lion) { s.lion = true; s.lionCard = true; s.guide = false; }
+        return s;
+      }
+      case 'next': {
+        if (!t || !isDone(s, t.id) || s.lionCard) return s0;
+        const c = camOf(s.cam);
+        if (s.idx + 1 < c.triggers.length) return enter(s, s.cam, s.idx + 1);
+        s.playing = false; s.guide = false;
+        if (allDone(s)) { s.screen = 'finish'; return s; }
+        s.screen = 'cameras';
+        const nxt = D.cams.find(k => k.n > s.cam && !camDone(s, k.n));
+        s.note = { kind: 'camDone', cam: s.cam, match: camMatch(s, s.cam), of: c.triggers.length, next: nxt ? nxt.n : null };
+        if (nxt) s.cam = nxt.n;
+        return s;
+      }
+      case 'frame': if (!t) return s0; s.frame = Math.max(0, Math.min(t.frames - 1, a.i | 0)); s.playing = false; return s;
+      case 'step': if (!t) return s0; s.frame = (s.frame + (a.d < 0 ? -1 : 1) + t.frames) % t.frames; s.playing = false; return s;
+      case 'play': if (!t || t.frames < 2) return s0; s.playing = a.on != null ? !!a.on : !s.playing; return s;
+      case 'tick':
+        if (!t || !s.playing || t.frames < 2 || s.picks[t.id] || s.guide || s.lionCard) return s0;
+        s.frame = (s.frame + 1) % t.frames; return s;
+      case 'guide': s.guide = a.open != null ? !!a.open : !s.guide; if (s.guide) s.visit = null; return s;
+      case 'closeLion': s.lionCard = false; return s;
+      case 'visit': {
+        const vn = a.v == null || a.v === '' ? null : +a.v;
+        if (vn != null && !D.visits.some(v => v.visit === vn)) return s0;
+        s.visit = vn; s.clip = []; if (vn != null) s.guide = false; return s;
+      }
+      case 'clip': {   // tick or untick one photo of the open visit: a.v = '<trigger id>:<frame>'; the order ticked is the clip order
+        if (s.visit == null) return s0;
+        const [id, f] = String(a.v).split(':'), t2 = D.byId[id];
+        if (!t2 || t2.visit !== s.visit || !(+f >= 0 && +f < t2.frames)) return s0;
+        const key = id + ':' + (+f), clip = s.clip || [];
+        if (clip.includes(key)) { s.clip = clip.filter(x => x !== key); return s; }
+        if (clip.length >= CLIP_MAX) { s.note = { kind: 'clipmax' }; return s; }
+        s.clip = clip.concat([key]); return s;
+      }
+      case 'note': s.note = a.note || null; return s;
+      case 'arm': s.armed = a.on == null ? true : !!a.on; return s;
+      case 'reset': return s0.armed || a.force ? init() : Object.assign({}, s0, { armed: true });
+      case 'codeIn': s.codeIn = String(a.v || '').slice(0, 400); return s;
+      case 'loadCode': {   // first click checks the code and asks; the second click (same code) replaces local progress
+        const code = a.code != null ? a.code : s.codeIn, got = readProgressCode(code);
+        if (!got) { s.note = { kind: 'load', ok: false }; return s; }
+        if (s0.loadArmed !== code) { s.loadArmed = code; s.note = { kind: 'load', ask: true, n: Object.keys(got.picks).filter(id => got.picks[id] === D.byId[id].answer || got.fixed[id]).length }; return s; }
+        const n = init(); Object.assign(n, { picks: got.picks, fixed: got.fixed, lion: D.triggers.some(x => x.answer === LION && got.picks[x.id]), screen: 'cameras' });
+        const nx = D.cams.find(k => !camDone(n, k.n)); if (nx) { n.cam = nx.n; n.idx = firstOpenIdx(n, nx.n); }
+        n.note = { kind: 'load', ok: true, n: nSorted(n) };
+        return n;
+      }
+      case 'fill': {   // for the videos and tests: experts' answers for whole cameras (a.cams) or the first a.count triggers; a.wrong = {id: first pick} (then fixed)
+        const picks = Object.assign({}, s.picks), fixed = Object.assign({}, s.fixed), wrong = a.wrong || {};
+        const list = a.cams ? D.triggers.filter(x => a.cams.includes(x.cam)) : D.triggers.slice(0, a.count == null ? D.total : a.count);
+        list.forEach(x => { if (!picks[x.id]) { picks[x.id] = wrong[x.id] && A[wrong[x.id]] ? wrong[x.id] : x.answer; } if (picks[x.id] !== x.answer) fixed[x.id] = true; });
+        s.picks = picks; s.fixed = fixed;
+        if (D.triggers.some(x => x.answer === LION && picks[x.id])) s.lion = true;
+        const nxt = D.cams.find(k => !camDone(s, k.n));
+        if (nxt) { s.cam = nxt.n; s.idx = firstOpenIdx(s, nxt.n); }
+        if (s.screen === 'sort') return enter(s, s.cam, s.idx);
+        return s;
+      }
+      default: return s0;
+    }
+  }
+
+  /* ---------- icons and drawings ---------- */
+  const IC = {
+    check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg>',
+    x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    left: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
+    right: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>',
+    play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg>',
+    pause: '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="5.5" y="4.5" width="4.5" height="15" rx="1"/><rect x="14" y="4.5" width="4.5" height="15" rx="1"/></svg>',
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 5.5c3-1.5 6-1.5 9 .5 3-2 6-2 9-.5v13c-3-1.5-6-1.5-9 .5-3-2-6-2-9-.5z"/><path d="M12 6v13"/></svg>',
+    lock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>',
+    info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.2"/></svg>',
+  };
+  /* guide photos: photos/guide/<slug>.jpg (480x360). The mountain lion and dog photos come from other Caltech Camera Traps cameras,
+     so no Camera 4 frame shows before the student finds the lion. */
+  const gimg = (key, base) => `<img class="fs-gimg" src="${esc(base)}guide/${A[key].slug}.jpg" alt="${esc(A[key].label)}">`;
+  const chImg = (key, base) => `<img class="fs-ch-img" src="${esc(base)}guide/${A[key].slug}.jpg" alt="">`;
+
+  /* the road map: Cameras 1-6 as pins along the planned road */
+  function roadMap(s, compact) {
+    const W = 1000, H = compact ? 140 : 200, mid = H - (compact ? 46 : 66), amp = compact ? 14 : 20;
+    const stem = compact ? 22 : 44, bh = compact ? 30 : 38, bw = compact ? 104 : 116, fsz = compact ? 17 : 20;
+    const y = x => mid + amp * Math.sin(x / W * Math.PI * 3 + .6);
+    let road = ''; for (let x = -10; x <= W + 10; x += 10) road += (road ? ' L' : 'M') + x + ' ' + y(x).toFixed(1);
+    const ridge = (base, amp, ph) => { let p = `M0 ${H}`; for (let x = 0; x <= W; x += 20) p += ` L${x} ${(base + amp * Math.sin(x / 90 + ph) + amp * .5 * Math.sin(x / 37 + ph * 2)).toFixed(1)}`; return p + ` L${W} ${H}Z`; };
+    const pins = D.cams.map((c, i) => {
+      const x = 85 + i * 166, py = y(x);
+      const st = camDone(s, c.n) ? 'done' : camOpen(s, c.n) ? 'open' : 'lock';
+      const col = st === 'done' ? '#5fd17a' : st === 'open' ? '#ff7a1a' : '#5d6b5b';
+      const ink = st === 'lock' ? '#0f120f' : '#0b0e0b';
+      return `<g data-k="pin-${c.n}"><line x1="${x}" y1="${py}" x2="${x}" y2="${py - stem}" stroke="${col}" stroke-width="3"/><circle cx="${x}" cy="${py}" r="6" fill="${col}"/>` +
+        `<rect x="${x - bw / 2}" y="${py - stem - bh}" width="${bw}" height="${bh}" rx="7" fill="${col}"/>` +
+        `<text x="${x}" y="${py - stem - bh / 2 + fsz * .36}" text-anchor="middle" font-family="Oxanium,Inter,sans-serif" font-weight="800" font-size="${fsz}" fill="${ink}">CAMERA ${c.n}</text></g>`;
+    }).join('');
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of the planned road with Cameras 1 to 6">` +
+      `<rect width="${W}" height="${H}" fill="#0b0e0b"/>` +
+      `<path d="${ridge(H * .3, 16, 0)}" fill="#141a14"/><path d="${ridge(H * .48, 12, 2)}" fill="#18201a"/>` +
+      `<path d="${road}" fill="none" stroke="#2c342c" stroke-width="${compact ? 24 : 30}" stroke-linecap="round"/>` +
+      `<path d="${road}" fill="none" stroke="#f1e6b0" stroke-width="2.5" stroke-dasharray="14 12" opacity=".7"/>` +
+      `<text x="${compact ? 990 : 16}" y="${H - (compact ? 8 : 14)}" text-anchor="${compact ? 'end' : 'start'}" font-family="Inter,sans-serif" font-size="${compact ? 14 : 17}" fill="#a8b9a4">Planned road through the canyon</text>` +
+      pins + `</svg>`;
+  }
+
+  /* one frame of a trigger file (the frames sit side by side in one JPG) */
+  function frameHTML(t, frame, base, ring, extra) {
+    const pct = (t.frames * 100).toFixed(3);
+    let svg = '';
+    if (ring) {
+      const bx = (t.boxes && t.boxes[frame]) || [];
+      if (bx.length) svg = `<svg class="fs-ring" viewBox="0 0 ${t.fw} 700" preserveAspectRatio="none">` + bx.map(b => {
+        const [, x, y, w, h] = b, rx = w / 2 + Math.max(16, w * .16), ry = h / 2 + Math.max(16, h * .2);
+        const cx = x + w / 2, cy = y + h / 2;
+        return `<ellipse class="fs-r1" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/><ellipse class="fs-r2" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/>`;
+      }).join('') + `</svg>`;
+    }
+    return `<div class="fs-photo" style="aspect-ratio:${t.fw}/700" data-k="photo">` +
+      `<img class="fs-sprite" src="${esc(base + t.file)}" alt="Camera photo ${frame + 1} of ${t.frames}" draggable="false" style="width:${pct}%;left:-${(frame * 100).toFixed(3)}%">` +
+      svg + (extra || '') + `</div>`;
+  }
+
+  /* ---------- view (pure) ---------- */
+  function view(s, o) {
+    o = o || {};
+    const base = o.base || 'photos/';
+    const cls = 'fs-app' + (o.live ? ' fs-live' : '');
+    if (!D) return `<div class="${cls}"><div class="fs-load">${o.error ? esc(o.error) : 'Loading the camera photos…'}</div></div>`;
+    let body;
+    if (s.screen === 'sort') body = vSort(s, base);
+    else if (s.screen === 'cameras') body = vCams(s);
+    else if (s.screen === 'visits') body = vVisits(s, base);
+    else if (s.screen === 'finish') body = vFinish(s);
+    else body = vStart(s, base);
+    let over = '';
+    if (s.guide) over += vGuide(s, base);
+    if (s.screen === 'sort' && s.lionCard) over += vLion(s, base);
+    if (s.screen === 'visits' && s.visit != null) over += vVisitCard(s, base);
+    return `<div class="${cls}" data-screen="${s.screen}">${vTop(s)}<main class="fs-main">${body}</main>${vFoot(s)}${over}</div>`;
+  }
+
+  function vTop(s) {
+    const n = nSorted(s), tab = (scr, label, on) => `<button class="fs-tab${on ? ' is-on' : ''}" data-act="go" data-v="${scr}" data-k="tab-${scr}">${label}</button>`;
+    const scr = s.screen;
+    return `<header class="fs-top">` +
+      `<div class="fs-brand"><span class="fs-brand-dot"></span><div class="fs-brand-t"><b>Fernhill Ecology</b><span>Canyon Road Survey</span></div></div>` +
+      `<nav class="fs-nav">${tab('start', 'Start', scr === 'start')}${tab('cameras', 'Cameras', scr === 'cameras' || scr === 'sort')}${tab('visits', 'Visits', scr === 'visits')}${tab('finish', 'Your code', scr === 'finish')}` +
+      `<button class="fs-tab fs-tab-g${s.guide ? ' is-on' : ''}" data-act="guide" data-k="tab-guide">${IC.book}Field guide</button></nav>` +
+      `<div class="fs-right"><div class="fs-prog" data-k="progress"><span class="fs-prog-t"><b>${n}</b> of ${D.total} sorted</span><span class="fs-bar"><i style="width:${(100 * n / D.total).toFixed(2)}%"></i></span></div>` +
+      `<div class="fs-lion${s.lion ? ' is-found' : ''}" data-k="lion-counter"><span class="fs-lion-k">MOUNTAIN LION:</span><span class="fs-lion-v">${s.lion ? 'FOUND' : 'not found yet'}</span></div></div>` +
+      `</header>`;
+  }
+
+  function vFoot(s) {
+    return `<footer class="fs-foot"><p>Photos: Caltech Camera Traps (National Park Service and U.S. Geological Survey cameras, Southwestern US), used under the Community Data License Agreement (Permissive 1.0).</p>` +
+      `<div class="fs-reset">${s.armed ? `<span class="fs-field">Click Reset again to erase all your picks.</span><button class="fs-btn2 is-armed" data-act="reset" data-k="reset">Reset</button><button class="fs-btn2" data-act="arm" data-v="0" data-k="reset-cancel">Cancel</button>`
+        : `<button class="fs-btn2" data-act="reset" data-k="reset">Reset</button>`}</div></footer>`;
+  }
+
+  function vStart(s, base) {
+    const n = nSorted(s);
+    return `<section class="fs-start">` +
+      `<div class="fs-start-a"><div class="fs-kick">Fernhill Ecology · Canyon Road Survey</div><h1 class="fs-h1">Fernhill Camera Sorter</h1>` +
+      `<p class="fs-lead">Six cameras along the new road took ${D.total} triggers in one week. A trigger is one burst of 1 to 3 photos.</p></div>` +
+      `<ol class="fs-st3"><li>Sort every trigger</li><li>Find the mountain lion</li><li>Copy your visits into the Crossing Plan</li></ol>` +
+      `<div class="fs-start-go"><button class="fs-btn" data-act="go" data-v="cameras" data-k="start">${n ? 'Keep sorting' : 'Start'}</button>` +
+      `<span class="fs-muted" data-k="saves-here">Your progress saves in this browser. Use the same browser every time.</span></div>` +
+      `<div class="fs-map">${roadMap(s)}</div>` +
+      vSwitch(s) +
+      `</section>`;
+  }
+
+  function vSwitch(s) {
+    const nt = s.note && (s.note.kind === 'pcode' || s.note.kind === 'load') ? s.note : null;
+    const code = nt && nt.kind === 'pcode' ? progressCode(s) : '';
+    let msg = '';
+    if (nt && nt.kind === 'pcode') msg = `<div class="fs-sw-out"><input class="fs-sw-in" readonly value="${esc(code)}" data-field="pcode" aria-label="Your progress code"><span class="${nt.ok ? 'fs-ok' : 'fs-field'}">${nt.ok ? 'Copied. Paste it into Load progress code on the other computer.' : 'Select the code and copy it with \u2318 C or Ctrl C.'}</span></div>`;
+    if (nt && nt.kind === 'load') msg = nt.ask ? `<span class="fs-field" data-k="load-ask">This code has ${nt.n} sorted triggers. It replaces the progress on this computer. Click Load and replace again to go on.</span>`
+      : nt.ok ? `<span class="fs-ok">Loaded: ${nt.n} of ${D.total} sorted.</span>` : `<span class="fs-field">That code doesn\u2019t look right. Copy it again on the other computer.</span>`;
+    return `<div class="fs-sw" data-k="switch"><b>Switching computers?</b>` +
+      `<div class="fs-sw-row"><button class="fs-btn2" data-act="pcode" data-k="copy-progress">Copy progress code</button></div>` +
+      `<div class="fs-sw-row fs-sw-load"><input class="fs-sw-in" type="text" placeholder="Paste a progress code" spellcheck="false" autocomplete="off" data-field="codein" aria-label="Progress code to load">` +
+      `<button class="fs-btn2${s.loadArmed ? ' is-armed' : ''}" data-act="loadCode" data-k="load-progress">${s.loadArmed ? 'Load and replace? Click again' : 'Load progress code'}</button></div>${msg}</div>`;
+  }
+
+  function vCams(s) {
+    const nt = s.note && s.note.kind === 'camDone' ? s.note : null;
+    const cards = D.cams.map(c => {
+      const n = c.triggers.length, k = sortedIn(s, c.n), done = k === n, open = camOpen(s, c.n);
+      const st = done ? 'done' : open ? 'open' : 'lock';
+      const label = done ? 'Done' : open ? (k ? 'Sorting' : 'Open') : 'Locked';
+      const line = done ? `<b>${k} of ${n}</b> \u00b7 ${camMatch(s, c.n)} right on the first try` : open ? `<b>${k} of ${n}</b> sorted` : `<b>${k} of ${n}</b> sorted \u00b7 opens when Camera ${c.n - 1} is done`;
+      const btn = done ? `<button class="fs-btn2" data-act="open" data-v="${c.n}" data-i="0" data-k="open-${c.n}">Look again</button>`
+        : open ? `<button class="fs-btn" data-act="open" data-v="${c.n}" data-k="open-${c.n}">${k ? 'Keep sorting' : 'Start sorting'}</button>`
+        : `<button class="fs-btn2" disabled data-k="open-${c.n}">${IC.lock.replace('<svg', '<svg width="18" height="18"')} Locked</button>`;
+      return `<div class="fs-cam is-${st}" data-k="cam-${c.n}"><div class="fs-cam-top"><span class="fs-cam-n">CAMERA ${c.n}</span><span class="fs-cam-s">${label}</span></div>` +
+        `<div class="fs-cam-line">${n} triggers</div><span class="fs-bar"><i style="width:${(100 * k / n).toFixed(1)}%;${done ? 'background:var(--fs-ok)' : ''}"></i></span>` +
+        `<div class="fs-cam-line">${line}</div>${btn}</div>`;
+    }).join('');
+    const all = allDone(s);
+    return `<section class="fs-cams"><div class="fs-cams-head"><div><h1 class="fs-h1">The six cameras on Canyon Road</h1>` +
+      `<p class="fs-muted" style="margin-top:6px">Sort the cameras in order. Each camera opens when you finish the one before it.</p></div>` +
+      (all ? `<button class="fs-btn" data-act="go" data-v="finish" data-k="see-score">See your score</button>` : '') + `</div>` +
+      (nt ? `<div class="fs-note" data-k="cam-done">${IC.check}<span>Camera ${nt.cam} done: ${nt.match} of ${nt.of} right on the first try.${nt.next ? ` Camera ${nt.next} is open.` : ''}</span></div>` : '') +
+      `<div class="fs-map">${roadMap(s, true)}</div><div class="fs-cgrid">${cards}</div></section>`;
+  }
+
+  function vSort(s, base) {
+    const t = cur(s); if (!t) return '';
+    const pick = s.picks[t.id];
+    const stamp = `<div class="fs-stamp" data-k="stamp"><span>CAMERA ${t.cam} · DAY ${t.day} · ${esc(t.time)} · ${t.idx + 1} of ${t.of}</span>${t.frames > 1 ? `<span class="fs-stamp-r">Photo ${s.frame + 1} of ${t.frames}</span>` : `<span class="fs-stamp-r">1 photo</span>`}</div>`;
+    let ctl = '';
+    if (t.frames > 1) {
+      let dots = ''; for (let i = 0; i < t.frames; i++) dots += `<button class="fs-dot${i === s.frame ? ' is-on' : ''}" data-act="frame" data-v="${i}" data-k="dot-${i}" aria-label="Photo ${i + 1}"><i></i></button>`;
+      ctl = `<div class="fs-ctl"><button class="fs-arrow" data-act="step" data-v="-1" data-k="prev" aria-label="Previous photo">${IC.left}</button><div class="fs-dots">${dots}</div>` +
+        `<button class="fs-arrow" data-act="step" data-v="1" data-k="nextframe" aria-label="Next photo">${IC.right}</button>` +
+        (pick ? '' : `<button class="fs-play${s.playing ? ' is-on' : ''}" data-act="play" data-k="play">${s.playing ? IC.pause + 'Pause' : IC.play + 'Play'}</button>`) + `</div>`;
+    }
+    const ringHere = !!pick && ((t.boxes && t.boxes[s.frame]) || []).length > 0;
+    const chip = ringHere ? `<span class="fs-ringchip" data-k="ring-note"><i></i>Orange ring: where the experts saw the animal</span>` : '';
+    const left = `<div class="fs-view"><div class="fs-photo-w">${frameHTML(t, s.frame, base, !!pick, chip)}${stamp}</div>${ctl}</div>`;
+    let side;
+    const ans = A[t.answer], fixing = needsFix(s, t.id);
+    const hasRing = (t.boxes || []).some(b => b.length);
+    const ringNote = '';
+    const btn = a => `<button class="fs-ch${a.key === 'Nothing' ? ' is-wide' : ''}${fixing && a.key === t.answer ? ' is-fix' : ''}${fixing && a.key === pick ? ' is-wrong' : ''}" data-act="pick" data-v="${esc(a.key)}" data-k="pick-${a.slug}">${chImg(a.key, base)}<span>${esc(a.label)}</span><kbd>${a.k}</kbd></button>`;
+    const last = t.idx + 1 >= t.of;
+    const nextLabel = last ? (D.triggers.every(x => x.id === t.id || isDone(s, x.id)) ? 'See your score' : `Finish Camera ${t.cam}`) : 'Next trigger';
+    if (!pick) {
+      side = `<div class="fs-side"><div class="fs-ask"><h2>What set off the camera?</h2><span>Look at every photo of the trigger before you pick.</span></div>` +
+        `<div class="fs-choices">${ANIMALS.map(btn).join('')}</div>` +
+        `<button class="fs-btn2 fs-guidebtn" data-act="guide" data-k="guide">${IC.book.replace('<svg', '<svg width="20" height="20"')} Not sure? Open the field guide</button></div>`;
+    } else if (fixing) {
+      const hint = s.note && s.note.kind === 'fixhint', hard = HARD.has(t.id), tip = hard ? '' : lookTip(pick, t.answer);
+      side = `<div class="fs-side"><div class="fs-fb ${hard ? 'is-hard' : 'is-bad'} is-compact" data-k="feedback">` +
+        (hard ? `<div class="fs-fb-head"><span class="fs-fb-icon">${IC.info}</span><span>Too hard to tell.</span></div>` +
+          `<div class="fs-fb-you">The experts said <b>${esc(ans.label)}</b>. You picked <b>${esc(A[pick].label)}</b>.</div>` +
+          `<p class="fs-fb-clue">This photo is too dark, too small or too cut off to name the animal for sure, so your pick counts as right.</p>`
+        : `<div class="fs-fb-head"><span class="fs-fb-icon">${IC.x}</span><span>The experts said: ${esc(ans.label)}.</span></div>` +
+          `<div class="fs-fb-you">You picked: <b>${esc(A[pick].label)}</b></div>` +
+          (tip ? `<p class="fs-fb-clue"><b>${esc(ans.label)} or ${esc(A[pick].label.toLowerCase())}?</b> ${esc(tip)}</p>` : `<p class="fs-fb-clue"><b>${esc(ans.label)}:</b> ${esc(ans.clue)}</p>`)) + ringNote +
+        `<p class="fs-fb-fix" data-k="fix-hint">${hint ? `Not that one. Click <b>${esc(ans.label)}</b>, the experts\u2019 answer.` : `Click <b>${esc(ans.label)}</b> below to ${hard ? 'log it' : 'fix your log'}.`}</p></div>` +
+        `<div class="fs-choices is-fixing">${ANIMALS.map(btn).join('')}</div>` +
+        `<button class="fs-btn" disabled data-k="next">${nextLabel}</button></div>`;
+    } else {
+      const ok = pick === t.answer;
+      side = `<div class="fs-side"><div class="fs-fb ${ok ? 'is-ok' : 'is-fixed'}" data-k="feedback">` +
+        `<div class="fs-fb-head"><span class="fs-fb-icon">${IC.check}</span><span>${ok ? 'Matches the experts.' : HARD.has(t.id) ? 'Logged.' : 'Fixed.'}</span></div>` +
+        (ok ? '' : HARD.has(t.id) ? `<div class="fs-fb-you">Your log now says <b>${esc(ans.label)}</b>. This photo was too hard to tell, so your first pick counts as right.</div>`
+          : `<div class="fs-fb-you">Your log now says <b>${esc(ans.label)}</b>. Your score still counts your first pick, <b>${esc(A[pick].label)}</b>.</div>`) +
+        `<div class="fs-fb-card">${gimg(t.answer, base)}<div><b>${esc(ans.label)}</b><p>${esc(ans.clue)}</p></div></div>${ringNote}` +
+        `<button class="fs-btn" data-act="next" data-k="next">${nextLabel} <kbd>Enter</kbd></button></div></div>`;
+    }
+    return `<section class="fs-sort">${left}${side}</section>`;
+  }
+
+  function vGuide(s, base) {
+    const items = ANIMALS.map(a => `<div class="fs-gi" data-k="g-${a.slug}"><div class="fs-gi-t"><b>${esc(a.label)}</b><p>${esc(a.clue)}</p></div>` +
+      `<div class="fs-gi-pics">${a.pics.map(([f, l]) => `<figure><img class="fs-gimg" src="${esc(base)}guide/${f}.jpg" alt="${esc(a.label)}: ${l === 'Day' ? 'a day photo' : 'a night photo'}"><figcaption>${l}</figcaption></figure>`).join('')}</div></div>`).join('');
+    return `<aside class="fs-guide" data-k="guide-panel"><div class="fs-guide-h"><h2>Field guide</h2><button class="fs-x" data-act="guide" data-v="0" data-k="guide-close" aria-label="Close the field guide">${IC.x}</button></div>` +
+      `<div class="fs-guide-b"><p>Real camera-trap photos of each animal, by day and by night, with the clues biologists use to tell them apart. Night photos are black and white.</p>${items}</div></aside>`;
+  }
+
+  function vLion(s, base) {
+    const t = cur(s), lv = D.visits.find(v => v.visit === t.visit) || { camera: t.cam, day: t.day, time: t.time };
+    const L = D.byId[LION_SHOT.id], shot = L && L.answer === LION ? L : t, fr = shot === L ? LION_SHOT.frame : 0;
+    const H = 440;   // show the top 440 px of the 700 px frame: the lion walks along the ridge, the ground below is empty
+    let ring = '';
+    if (shot === L) { const [cx, cy, rx, ry] = LION_SHOT.collar;
+      ring = `<svg class="fs-ring" viewBox="0 0 ${shot.fw} ${H}" preserveAspectRatio="none"><ellipse class="fs-r1" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/><ellipse class="fs-r2" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/></svg>` +
+        `<span class="fs-rtag" style="left:${(100 * cx / shot.fw).toFixed(2)}%;top:${(100 * (cy + ry + 10) / H).toFixed(2)}%;transform:translate(-50%,0)">GPS COLLAR</span>`; }
+    return `<div class="fs-over" data-k="lion-card"><div class="fs-lc">` +
+      `<div class="fs-lc-photo" style="aspect-ratio:${shot.fw}/${H}" data-k="lion-photo"><img src="${esc(base + shot.file)}" alt="The mountain lion" draggable="false" style="width:${shot.frames * 100}%;left:-${fr * 100}%">${ring}</div>` +
+      `<div class="fs-lc-text"><h2 class="fs-lc-tag"><span class="fs-lc-big">MOUNTAIN LION FOUND</span> <span class="fs-lc-where" data-k="lion-where">\u00b7 Camera ${lv.camera} \u00b7 Day ${lv.day} \u00b7 ${esc(lv.time)}</span></h2>` +
+      `<p>See the collar? Biologists put GPS collars on mountain lions to follow where they go. P-22, the famous mountain lion of Los Angeles, wore one too.</p>` +
+      `<p class="fs-lc-write">It\u2019s saved in your Visits list. You\u2019ll add it to your Crossing Plan in Mission 3.</p>` +
+      `<button class="fs-btn" data-act="closeLion" data-k="lion-ok">Keep sorting <kbd>Enter</kbd></button></div></div></div>`;
+  }
+
+  function vVisits(s, base) {
+    const vs = shownVisits(s), total = D.visits.length, txt = tsv(s);
+    const cp = s.note && s.note.kind === 'copy' ? s.note : null;
+    const rows = vs.map(v => `<tr data-k="visit-${v.visit}"><td class="fs-num" data-l="Visit">${v.visit}</td><td>Camera ${v.camera}</td><td data-l="Day">${v.day}</td><td>${esc(v.time)}</td><td><b>${esc(v.animal)}</b></td>` +
+      `<td class="${kindOf(v) === 'Pet' ? 'fs-pet' : ''}">${kindOf(v)}</td><td data-l="Triggers">${v.triggers}</td>` +
+      `<td class="fs-c-s"><button class="fs-btn2" data-act="visit" data-v="${v.visit}" data-k="photos-${v.visit}">Pick photos</button></td></tr>`).join('');
+    const status = cp ? (cp.ok ? `<div class="fs-note" data-k="copy-status">${IC.check}<span>Copied ${cp.n} visits. In your Crossing Plan, click cell A1 on the Visits tab and paste (⌘ V on a Mac, Ctrl V on Windows).</span></div>`
+      : `<div class="fs-note is-warn" data-k="copy-status">${IC.info}<span>Your browser blocked the copy button. Use the box at the bottom of this page instead.</span></div>`) : '';
+    return `<section class="fs-visits"><div><h1 class="fs-h1">Your visits</h1>` +
+      `<p class="fs-muted" style="margin-top:6px">${vs.length === total ? `All ${total} visits from the six cameras.` : `Showing ${vs.length} of ${total} visits. Sort more cameras to add the rest.`} Visits come from your picks, fixed where the experts disagreed.</p></div>` +
+      `<div class="fs-rules"><div class="fs-rule" data-k="rule"><b>The 30-minute rule</b>A visit is one animal coming by. When the same kind of animal sets off the same camera again within 30 minutes, it\u2019s the same visit.</div>` +
+      `<div class="fs-rule"><b>Wild or pet</b>House cats and dogs live with people. The crossing is for wild animals.</div></div>` +
+      `<div class="fs-copyrow"><button class="fs-btn" data-act="copy" data-k="copy" ${vs.length ? '' : 'disabled'}>Copy for Google Sheets</button><span class="fs-muted">Copies every row below, with the header row.</span></div>${status}` +
+      (vs.length ? `<p class="fs-muted" data-k="day-color">Daytime visits (about 7 AM to 5 PM) have color photos.</p><table class="fs-table"><thead><tr><th>Visit</th><th>Camera</th><th>Day</th><th>Time</th><th>Animal</th><th>Wild or pet</th><th>Triggers</th><th>Clip photos</th></tr></thead><tbody>${rows}</tbody></table>`
+        : `<div class="fs-note is-warn">${IC.info}<span>No visits yet. Sort Camera 1 to see its visits here.</span></div>`) +
+      `<div class="fs-fallback${cp && !cp.ok ? ' is-hot' : ''}" data-k="copy-box"><b>Copy button not working?</b><span class="fs-muted">Click in the box. That selects all of it. Then press ⌘ C on a Mac or Ctrl C on Windows.</span>` +
+      `<textarea class="fs-tsv" readonly rows="5" spellcheck="false" data-field="tsv" aria-label="Your visits as text">${esc(txt)}</textarea></div></section>`;
+  }
+
+  function vVisitCard(s, base) {
+    const v = D.visits.find(x => x.visit === s.visit); if (!v) return '';
+    const trig = (D.visitTrig[v.visit] || []).map(id => D.byId[id]);
+    const clip = s.clip || [], n = clip.length, okN = n >= CLIP_MIN && n <= CLIP_MAX;
+    let k = 0; const nPh = trig.reduce((a, t) => a + t.frames, 0);
+    const thumbs = trig.map(t => { let h = ''; for (let f = 0; f < t.frames; f++) { k++; const pos = t.frames > 1 ? (100 * f / (t.frames - 1)).toFixed(3) : 0;
+      const key = t.id + ':' + f, at = clip.indexOf(key);
+      h += `<button class="fs-th${at >= 0 ? ' is-on' : ''}" data-act="clip" data-v="${key}" data-k="clip-${t.id}-${f}" aria-pressed="${at >= 0}" aria-label="Photo ${k}, ${esc(t.time)}" style="background-image:url('${esc(base + t.file)}');background-size:${t.frames * 100}% 100%;background-position:${pos}% 0">` +
+        `${at >= 0 ? `<b>${at === 0 ? '1 · first' : at + 1}</b>` : '<i></i>'}<span>${k} · ${esc(t.time)}</span></button>`; } return h; }).join('');
+    const sv = s.note && s.note.kind === 'save' && s.note.v === v.visit ? s.note : null;
+    const msg = !sv ? '' : sv.st === 'working' ? `<span class="fs-muted">Making the ZIP…</span>` : sv.st === 'saved' ? `<span class="fs-note" data-k="save-status">${IC.check}<span>Saved ${esc(sv.name)}. Look in your Downloads folder.</span></span>`
+      : sv.st === 'declined' ? `<span class="fs-muted" data-k="save-status">Not saved. Click Save photos to try again.</span>` : `<span class="fs-note is-warn" data-k="save-status">${IC.info}<span>${esc(sv.msg || 'Saving didn’t work here.')}</span></span>`;
+    const maxNote = s.note && s.note.kind === 'clipmax' ? `<span class="fs-field">You can pick up to ${CLIP_MAX}. Click a picked photo to drop it.</span>` : '';
+    return `<div class="fs-over" data-k="visit-card"><div class="fs-vc"><div class="fs-vc-h"><h2>Visit ${v.visit} · ${esc(v.animal)}</h2><button class="fs-x" data-act="visit" data-v="" data-k="visit-close" aria-label="Close">${IC.x}</button></div>` +
+      `<p class="fs-capline" data-k="caption">Each photo gets this caption: <b>${esc(caption(v))}</b></p>` +
+      `<div class="fs-cliphead"><p class="fs-muted">Pick ${CLIP_MIN} to ${CLIP_MAX} photos for your clip, in the order you want them. This visit has ${nPh} photo${nPh === 1 ? '' : 's'}.</p>` +
+      `<span class="fs-clipn${okN ? ' is-ok' : ''}" data-k="clip-count">${n} picked · pick ${CLIP_MIN} to ${CLIP_MAX}</span></div>${maxNote}` +
+      `<div class="fs-strip">${thumbs}</div>` +
+      `<div class="fs-vc-row"><button class="fs-btn" data-act="save" data-v="${v.visit}" data-k="save-zip" ${okN && !(sv && sv.st === 'working') ? '' : 'disabled'}>Save photos</button><span class="fs-muted">${esc(zipName(v))}</span></div>${msg}</div></div>`;
+  }
+
+  function vFinish(s) {
+    const n = nSorted(s), m = nMatch(s);
+    if (n < D.total) return `<section class="fs-fin"><h1 class="fs-h1">Your code</h1><p class="fs-lead">Sort all ${D.total} triggers to get your code. You have sorted ${n} so far.</p>` +
+      `<button class="fs-btn" data-act="go" data-v="cameras" data-k="keep">Keep sorting</button></section>`;
+    const pct = pctOf(s), code = scoreCode(pct), cp = s.note && s.note.kind === 'code' ? s.note : null;
+    return `<section class="fs-fin"><div class="fs-kick">All ${D.total} triggers sorted</div><h1 class="fs-h1">Your code</h1>` +
+      `<p class="fs-score" data-k="score">Your score: ${m} of ${D.total} right on the first try (${pct}%)</p>` +
+      `<div class="fs-code"><span class="fs-code-v" data-k="code">${code}</span><button class="fs-btn" data-act="copycode" data-k="copycode">Copy code</button></div>` +
+      (cp ? (cp.ok ? `<div class="fs-note">${IC.check}<span>Code copied.</span></div>` : `<div class="fs-note is-warn">${IC.info}<span>Copy didn’t work here. Select the code and copy it with ⌘ C or Ctrl C.</span></div>`) : '') +
+      `<p class="fs-lead">Turn in this code with your Crossing Plan.</p>` +
+      `<button class="fs-btn2" data-act="go" data-v="visits" data-k="to-visits">See your visits</button></section>`;
+  }
+
+  /* ---------- the ZIP of one visit (stored, no compression: the photos are JPEGs already) ---------- */
+  const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  function crc32(u8) { let c = 0xFFFFFFFF; for (let i = 0; i < u8.length; i++) c = CRC[(c ^ u8[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+  function zipStore(files) {
+    const enc = new TextEncoder(), parts = [], cen = []; let off = 0, cenSize = 0;
+    const d = new Date(), time = (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1), date = ((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate();
+    files.forEach(f => {
+      const nm = enc.encode(f.name), crc = crc32(f.data), sz = f.data.length;
+      const lh = new DataView(new ArrayBuffer(30));
+      lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0, true); lh.setUint16(8, 0, true); lh.setUint16(10, time, true); lh.setUint16(12, date, true);
+      lh.setUint32(14, crc, true); lh.setUint32(18, sz, true); lh.setUint32(22, sz, true); lh.setUint16(26, nm.length, true); lh.setUint16(28, 0, true);
+      parts.push(lh.buffer, nm, f.data);
+      const ch = new DataView(new ArrayBuffer(46));
+      ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0, true); ch.setUint16(10, 0, true); ch.setUint16(12, time, true); ch.setUint16(14, date, true);
+      ch.setUint32(16, crc, true); ch.setUint32(20, sz, true); ch.setUint32(24, sz, true); ch.setUint16(28, nm.length, true); ch.setUint16(30, 0, true); ch.setUint16(32, 0, true);
+      ch.setUint16(34, 0, true); ch.setUint16(36, 0, true); ch.setUint32(38, 0, true); ch.setUint32(42, off, true);
+      cen.push(ch.buffer, nm); cenSize += 46 + nm.length; off += 30 + nm.length + sz;
+    });
+    const end = new DataView(new ArrayBuffer(22));
+    end.setUint32(0, 0x06054b50, true); end.setUint16(4, 0, true); end.setUint16(6, 0, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true);
+    end.setUint32(12, cenSize, true); end.setUint32(16, off, true); end.setUint16(20, 0, true);
+    return new Blob(parts.concat(cen, [end.buffer]), { type: 'application/zip' });
+  }
+  async function decode(blob) {
+    if (G.createImageBitmap) { try { return await createImageBitmap(blob); } catch (e) { } }
+    const url = URL.createObjectURL(blob);
+    try { const im = new Image(); im.src = url; await im.decode(); return im; } finally { setTimeout(() => URL.revokeObjectURL(url), 1000); }
+  }
+  /* the ticked photos of one visit, cut out of the trigger files, as 1.jpg, 2.jpg … in the order ticked */
+  /* the trail-camera info bar: a solid dark strip across the bottom (9% of the height) with the caption in capitals */
+  async function stampFont(px) {
+    try { if (document.fonts && document.fonts.load) { await document.fonts.load(`800 ${px}px Oxanium`); if (document.fonts.check(`800 ${px}px Oxanium`)) return `800 ${px}px Oxanium, Arial, sans-serif`; } } catch (e) { }
+    return `bold ${px}px Arial, Helvetica, sans-serif`;
+  }
+  // text = the caption (left, white); right = the photo's place in the clip, e.g. "2 OF 5" (right end, dimmer). The caption shrinks if they'd meet.
+  function stampBar(ctx, w, h, text, font, right) {
+    const bh = Math.round(h * .09), pad = Math.round(bh * .45), base = Math.round(bh * .5), y = h - bh / 2 + 1;
+    const at = px => font.replace(/\d+px/, px + 'px');
+    ctx.fillStyle = '#0b0e0b'; ctx.fillRect(0, h - bh, w, bh);
+    ctx.textBaseline = 'middle';
+    let rw = 0;
+    if (right) { ctx.font = at(base); rw = ctx.measureText(right).width; ctx.fillStyle = 'rgba(255,255,255,.7)'; ctx.textAlign = 'right'; ctx.fillText(right, w - pad, y); }
+    const room = w - 2 * pad - (right ? rw + pad : 0);
+    let px = base; ctx.font = at(px);
+    while (ctx.measureText(text).width > room && px > 12) { px--; ctx.font = at(px); }
+    ctx.fillStyle = '#ffffff'; ctx.textAlign = 'left';
+    ctx.fillText(text, pad, y);
+  }
+  async function visitZip(visitNo, clip, base) {
+    const v = D.visits.find(x => x.visit === visitNo); if (!v) throw new Error('visit');
+    const files = [], imgs = {}, text = caption(v).toUpperCase(), font = await stampFont(Math.round(700 * .09 * .5));
+    const keys = clip.filter(key => { const [id, fs] = key.split(':'), t = D.byId[id]; return t && t.visit === visitNo && +fs >= 0 && +fs < t.frames; });
+    for (const key of keys) {
+      const [id, fs] = key.split(':'), t = D.byId[id], f = +fs;
+      if (!imgs[t.file]) { const res = await fetch(base + t.file); if (!res.ok) throw new Error('photo ' + t.file); imgs[t.file] = await decode(await res.blob()); }
+      const c = document.createElement('canvas'); c.width = t.fw; c.height = 700;
+      const ctx = c.getContext('2d');
+      ctx.drawImage(imgs[t.file], f * t.fw, 0, t.fw, 700, 0, 0, t.fw, 700);
+      stampBar(ctx, t.fw, 700, text, font, `${files.length + 1} OF ${keys.length}`);
+      const jb = await new Promise((ok, no) => c.toBlob(b => b ? ok(b) : no(new Error('jpeg')), 'image/jpeg', 0.9));
+      files.push({ name: `${files.length + 1}.jpg`, data: new Uint8Array(await jb.arrayBuffer()) });
+    }
+    if (!files.length) throw new Error('no photos picked');
+    return { blob: zipStore(files), name: zipName(v), count: files.length };
+  }
+
+  /* ---------- saving a file: the Artifact "downloads" capability, or a normal download on a static host ---------- */
+  let dlPromise = null;
+  function downloadsNS() {
+    if (!G.claude || typeof G.claude.use !== 'function') return Promise.resolve(null);
+    if (!dlPromise) dlPromise = Promise.resolve().then(() => G.claude.use('downloads')).catch(() => null);
+    return dlPromise;
+  }
+  async function saveFile(name, blob) {
+    if (G.claude && typeof G.claude.use === 'function') {
+      const dl = await downloadsNS();
+      if (dl && typeof dl.save === 'function') {
+        try { await dl.save({ filename: name, data: blob }); return { st: 'saved' }; }
+        catch (e) {
+          const code = e && e.code;
+          if (code === 'declined') return { st: 'declined' };
+          if (code === 'rate_limited') return { st: 'error', msg: 'Another save is still open. Finish that one, then try again.' };
+          if (code === 'host_unavailable') return { st: 'error', msg: 'This app can’t save files. Open the Sorter in a browser on a computer to save the photos.' };
+          return { st: 'error', msg: 'Saving didn’t work here. Reload the page and try again.' };
+        }
+      }
+      return { st: 'error', msg: 'Saving files is turned off on this page. Reload the page, click Save photos again, and allow the download if your browser asks.' };
+    }
+    const url = URL.createObjectURL(blob), a = document.createElement('a');
+    a.href = url; a.download = name; a.rel = 'noopener'; a.style.display = 'none';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    return { st: 'saved' };
+  }
+
+  /* ---------- the live page ---------- */
+  function morph(a, b) {
+    if (a.nodeType !== b.nodeType || a.nodeName !== b.nodeName) { a.replaceWith(b); return; }
+    if (a.nodeType === 3 || a.nodeType === 8) { if (a.nodeValue !== b.nodeValue) a.nodeValue = b.nodeValue; return; }
+    if (a.nodeType !== 1) return;
+    for (const at of Array.from(a.attributes)) if (!b.hasAttribute(at.name)) a.removeAttribute(at.name);
+    for (const at of Array.from(b.attributes)) if (a.getAttribute(at.name) !== at.value) a.setAttribute(at.name, at.value);
+    if (a.nodeName === 'TEXTAREA') { if (a.value !== b.value) a.value = b.value; return; }
+    const ac = Array.from(a.childNodes), bc = Array.from(b.childNodes);
+    for (let i = 0; i < bc.length; i++) { if (i < ac.length) morph(ac[i], bc[i]); else a.appendChild(bc[i]); }
+    for (let i = bc.length; i < ac.length; i++) ac[i].remove();
+  }
+  function storeGet() { try { return G.localStorage ? G.localStorage.getItem(KEY) : null; } catch (e) { return null; } }
+  function storeSet(s) { try { if (G.localStorage) G.localStorage.setItem(KEY, JSON.stringify(persistable(s))); } catch (e) { } }
+
+  function mount(el, opts) {
+    opts = opts || {};
+    const base = opts.base || 'photos/';
+    let s = init(), armT = 0, tickT = 0, error = null;
+    const tpl = document.createElement('template');
+    function render() {
+      const html = view(s, { live: true, base, error });
+      tpl.innerHTML = html;
+      const nu = tpl.content.firstElementChild;
+      if (!el.firstElementChild) el.appendChild(nu); else morph(el.firstElementChild, nu);
+      preload();
+    }
+    function preload() {
+      if (!D || s.screen !== 'sort') return;
+      const t = cur(s); if (!t) return;
+      const nx = camOf(s.cam).triggers[s.idx + 1]; if (nx) { const im = new Image(); im.src = base + nx.file; }
+    }
+    function dispatch(a) {
+      const prev = s; s = reduce(s, a);
+      if (s === prev) return;
+      if (a.type !== 'tick') storeSet(s);
+      if (a.type === 'arm' || (a.type === 'reset' && s.armed)) { clearTimeout(armT); armT = setTimeout(() => dispatch({ type: 'arm', on: false }), 5000); }
+      const scrollTop = prev.screen !== s.screen || (a.type === 'next' && s.screen !== 'sort');
+      render();
+      if (scrollTop) try { G.scrollTo(0, 0); } catch (e) { }
+    }
+    async function copyText(text, ta) {
+      try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(text); return true; } } catch (e) { }
+      try {
+        const t = ta || document.createElement('textarea');
+        if (!ta) { t.value = text; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); }
+        t.focus(); t.select(); const ok = document.execCommand && document.execCommand('copy');
+        if (!ta) t.remove();
+        return !!ok;
+      } catch (e) { return false; }
+    }
+    el.addEventListener('click', ev => {
+      const b = ev.target.closest('[data-act]'); if (!b || b.disabled || !el.contains(b)) return;
+      const act = b.dataset.act, v = b.dataset.v;
+      if (act === 'go') dispatch({ type: 'go', screen: v });
+      else if (act === 'open') dispatch({ type: 'open', cam: +v, idx: b.dataset.i != null ? +b.dataset.i : undefined });
+      else if (act === 'pick') dispatch({ type: 'pick', key: v });
+      else if (act === 'frame') dispatch({ type: 'frame', i: +v });
+      else if (act === 'step') dispatch({ type: 'step', d: +v });
+      else if (act === 'guide') dispatch({ type: 'guide', open: v != null ? v === '1' : undefined });
+      else if (act === 'visit') dispatch({ type: 'visit', v: v === '' ? null : +v });
+      else if (act === 'arm') dispatch({ type: 'arm', on: v !== '0' });
+      else if (act === 'copy') {
+        const text = tsv(s), n = shownVisits(s).length;
+        copyText(text, el.querySelector('[data-field="tsv"]')).then(ok => dispatch({ type: 'note', note: { kind: 'copy', ok, n } }));
+      } else if (act === 'pcode') {
+        copyText(progressCode(s)).then(ok => dispatch({ type: 'note', note: { kind: 'pcode', ok } }));
+      } else if (act === 'loadCode') {
+        const inp = el.querySelector('[data-field="codein"]'); dispatch({ type: 'loadCode', code: inp ? inp.value.trim() : '' });
+      } else if (act === 'copycode') {
+        copyText(scoreCode(pctOf(s))).then(ok => dispatch({ type: 'note', note: { kind: 'code', ok } }));
+      } else if (act === 'clip') dispatch({ type: 'clip', v });
+      else if (act === 'copycap') {
+        const vv = D.visits.find(x => x.visit === s.visit); if (!vv) return;
+        copyText(caption(vv)).then(ok => dispatch({ type: 'note', note: { kind: 'cap', ok } }));
+      } else if (act === 'save') {
+        const vn = +v, clip = (s.clip || []).slice();
+        if (clip.length < CLIP_MIN || clip.length > CLIP_MAX) return;
+        dispatch({ type: 'note', note: { kind: 'save', v: vn, st: 'working' } });
+        downloadsNS();
+        visitZip(vn, clip, base).then(z => saveFile(z.name, z.blob).then(r => dispatch({ type: 'note', note: Object.assign({ kind: 'save', v: vn, name: z.name }, r) })))
+          .catch(e => dispatch({ type: 'note', note: { kind: 'save', v: vn, st: 'error', msg: 'Couldn’t make the ZIP (' + (e && e.message || 'error') + '). Reload the page and try again.' } }));
+      } else dispatch({ type: act });
+    });
+    const selAll = t => t && t.dataset && (t.dataset.field === 'tsv' || t.dataset.field === 'pcode');
+    el.addEventListener('focusin', ev => { const t = ev.target; if (selAll(t)) setTimeout(() => { try { t.select(); } catch (e) { } }, 0); });
+    el.addEventListener('mouseup', ev => { const t = ev.target; if (selAll(t)) { ev.preventDefault(); try { t.select(); } catch (e) { } } });
+    el.addEventListener('keydown', ev => { const t = ev.target; if (t && t.dataset && t.dataset.field === 'codein' && ev.key === 'Enter') { ev.preventDefault(); dispatch({ type: 'loadCode', code: t.value.trim() }); } });
+    el.addEventListener('click', ev => { if (ev.target.classList && ev.target.classList.contains('fs-over')) dispatch(s.lionCard ? { type: 'closeLion' } : { type: 'visit', v: null }); });
+    document.addEventListener('keydown', ev => {
+      if (!D || ev.metaKey || ev.ctrlKey || ev.altKey) return;
+      const tg = ev.target; if (tg && (tg.tagName === 'TEXTAREA' || tg.tagName === 'INPUT' || tg.isContentEditable)) return;
+      const k = ev.key;
+      if (k === 'Escape') { if (s.lionCard) dispatch({ type: 'closeLion' }); else if (s.visit != null) dispatch({ type: 'visit', v: null }); else if (s.guide) dispatch({ type: 'guide', open: false }); return; }
+      if (s.lionCard) { if (k === 'Enter') { ev.preventDefault(); dispatch({ type: 'closeLion' }); } return; }
+      if (s.screen !== 'sort') return;
+      const t = cur(s); if (!t) return;
+      if (k === 'ArrowLeft') { ev.preventDefault(); dispatch({ type: 'step', d: -1 }); }
+      else if (k === 'ArrowRight') { ev.preventDefault(); dispatch({ type: 'step', d: 1 }); }
+      else if (k === ' ' || k === 'Spacebar') { if (tg && tg.tagName === 'BUTTON') return; ev.preventDefault(); dispatch({ type: 'play' }); }
+      else if (k === 'Enter') { if (isDone(s, t.id)) { ev.preventDefault(); dispatch({ type: 'next' }); } }
+      else if ((!s.picks[t.id] || needsFix(s, t.id)) && KEYMAP[k.toLowerCase()]) { ev.preventDefault(); dispatch({ type: 'pick', key: KEYMAP[k.toLowerCase()] }); }
+    });
+    tickT = setInterval(() => { if (s.playing && !document.hidden) dispatch({ type: 'tick' }); }, 1000);
+    render();
+    fetch(base + 'manifest.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(m => {
+      setData(m); s = restore(storeGet()); render();
+    }).catch(e => { error = 'Couldn’t load the camera photos. Reload the page to try again.'; render(); });
+    downloadsNS();
+    return { get state() { return s; }, dispatch, render };
+  }
+
+  G.LS = { VERSION, KEY, ANIMALS, CLIP_MIN, CLIP_MAX, progressCode, readProgressCode, stampBar, stampFont, setData, init, reduce, view, mount, tsv, scoreCode, zipName, caption, restore, persistable, visitZip, zipStore, crc32,
+    shownVisits: s => shownVisits(s), stats: s => ({ sorted: nSorted(s), match: nMatch(s), pct: pctOf(s), total: D.total }) };
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>window.FS_APP = LS.mount(document.getElementById('fs-root'));</script>
+</body>
+</html>

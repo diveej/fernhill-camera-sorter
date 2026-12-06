@@ -1,0 +1,5855 @@
+{
+ "source": "Caltech Camera Traps (Beery, Van Horn, Perona 2018), NPS and USGS cameras in the Southwestern US, CDLA-Permissive-1.0, via lila.science",
+ "cameras": [
+  {
+   "n": 1,
+   "loc": "46",
+   "week_start": "2012-03-17 12:00:00",
+   "triggers": [
+    {
+     "id": "c1_05",
+     "file": "c1_05.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 3,
+     "time": "12:07 AM",
+     "clock": "12:07:24",
+     "real": "2012-03-19T12:07:24",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        78.6,
+        332.5,
+        216.7,
+        140.7
+       ]
+      ],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 1,
+     "answer": "Coyote",
+     "visit": 1
+    },
+    {
+     "id": "c1_01",
+     "file": "c1_01.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "1:28 AM",
+     "clock": "01:28:03",
+     "real": "2012-03-19T01:28:03",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        610.8,
+        331.2,
+        204.1,
+        130.5
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        343.5,
+        385.7,
+        136.9,
+        83.7
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        136.1,
+        385.5,
+        104.1,
+        87.9
+       ]
+      ]
+     ],
+     "order": 2,
+     "answer": "Rabbit",
+     "visit": 2
+    },
+    {
+     "id": "c1_02",
+     "file": "c1_02.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "2:34 AM",
+     "clock": "02:34:34",
+     "real": "2012-03-19T02:34:34",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        676.7,
+        261.5,
+        91.2,
+        86.2
+       ]
+      ],
+      [],
+      []
+     ],
+     "order": 3,
+     "answer": "Rabbit",
+     "visit": 3
+    },
+    {
+     "id": "c1_03",
+     "file": "c1_03.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "3:14 AM",
+     "clock": "03:14:13",
+     "real": "2012-03-19T03:14:13",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        33.0,
+        317.3,
+        164.8,
+        91.2
+       ]
+      ],
+      [
+       [
+        "cat",
+        116.6,
+        312.2,
+        164.8,
+        88.7
+       ]
+      ],
+      [
+       [
+        "cat",
+        188.8,
+        313.5,
+        178.7,
+        98.9
+       ]
+      ]
+     ],
+     "order": 4,
+     "answer": "House cat",
+     "visit": 4
+    },
+    {
+     "id": "c1_04",
+     "file": "c1_04.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "3:14 AM",
+     "clock": "03:14:16",
+     "real": "2012-03-19T03:14:16",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        375.1,
+        278.0,
+        145.7,
+        96.3
+       ]
+      ],
+      [
+       [
+        "cat",
+        523.4,
+        246.3,
+        150.8,
+        98.9
+       ]
+      ],
+      [
+       [
+        "cat",
+        700.8,
+        198.2,
+        143.2,
+        81.1
+       ]
+      ]
+     ],
+     "order": 5,
+     "answer": "House cat",
+     "visit": 4
+    },
+    {
+     "id": "c1_08",
+     "file": "c1_08.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 4,
+     "time": "12:06 AM",
+     "clock": "12:06:04",
+     "real": "2012-03-20T12:06:04",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        783.2,
+        305.9,
+        130.5,
+        96.3
+       ]
+      ],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 6,
+     "answer": "Opossum",
+     "visit": 5
+    },
+    {
+     "id": "c1_09",
+     "file": "c1_09.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "12:26 AM",
+     "clock": "12:26:48",
+     "real": "2012-03-20T12:26:48",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        555.1,
+        271.7,
+        134.4,
+        126.7
+       ]
+      ],
+      [
+       [
+        "opossum",
+        678.0,
+        229.9,
+        91.2,
+        91.2
+       ]
+      ],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 7,
+     "answer": "Opossum",
+     "visit": 5
+    },
+    {
+     "id": "c1_06",
+     "file": "c1_06.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "7:44 AM",
+     "clock": "07:44:58",
+     "real": "2012-03-20T07:44:58",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        227.5,
+        347.1,
+        68.4,
+        75.4
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        348.5,
+        307.2,
+        82.4,
+        68.4
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        267.4,
+        335.0,
+        77.3,
+        45.3
+       ]
+      ]
+     ],
+     "order": 8,
+     "answer": "Rabbit",
+     "visit": 6
+    },
+    {
+     "id": "c1_07",
+     "file": "c1_07.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "7:46 AM",
+     "clock": "07:46:02",
+     "real": "2012-03-20T07:46:02",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        626.0,
+        270.4,
+        79.9,
+        82.4
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        807.3,
+        215.9,
+        60.8,
+        71.0
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        812.4,
+        217.2,
+        59.6,
+        64.7
+       ]
+      ]
+     ],
+     "order": 9,
+     "answer": "Rabbit",
+     "visit": 6
+    },
+    {
+     "id": "c1_10",
+     "file": "c1_10.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "8:04 PM",
+     "clock": "20:04:38",
+     "real": "2012-03-20T20:04:38",
+     "labels": [
+      "rodent"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 10,
+     "answer": "Mouse or rat",
+     "visit": 7
+    },
+    {
+     "id": "c1_13",
+     "file": "c1_13.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "12:26 AM",
+     "clock": "12:26:12",
+     "real": "2012-03-21T12:26:12",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        566.5,
+        278.0,
+        125.4,
+        78.6
+       ]
+      ],
+      [
+       [
+        "opossum",
+        661.5,
+        237.5,
+        115.3,
+        81.1
+       ]
+      ],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 11,
+     "answer": "Opossum",
+     "visit": 8
+    },
+    {
+     "id": "c1_11",
+     "file": "c1_11.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 5,
+     "time": "6:14 AM",
+     "clock": "06:14:04",
+     "real": "2012-03-21T06:14:04",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        377.7,
+        352.8,
+        115.3,
+        74.8
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        199.0,
+        416.1,
+        100.1,
+        73.5
+       ]
+      ]
+     ],
+     "order": 12,
+     "answer": "Rabbit",
+     "visit": 9
+    },
+    {
+     "id": "c1_12",
+     "file": "c1_12.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "10:30 AM",
+     "clock": "10:30:28",
+     "real": "2012-03-21T10:30:28",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        381.5,
+        300.8,
+        45.6,
+        49.4
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        600.4,
+        205.1,
+        57.0,
+        60.2
+       ]
+      ],
+      []
+     ],
+     "order": 13,
+     "answer": "Rabbit",
+     "visit": 10
+    },
+    {
+     "id": "c1_14",
+     "file": "c1_14.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "8:27 PM",
+     "clock": "20:27:36",
+     "real": "2012-03-21T20:27:36",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [
+       [
+        "bobcat",
+        540.2,
+        277.1,
+        139.7,
+        134.7
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        439.1,
+        324.9,
+        167.9,
+        145.1
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        343.5,
+        381.9,
+        169.8,
+        141.9
+       ]
+      ]
+     ],
+     "order": 14,
+     "answer": "Bobcat",
+     "visit": 11
+    },
+    {
+     "id": "c1_15",
+     "file": "c1_15.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "8:39 PM",
+     "clock": "20:39:27",
+     "real": "2012-03-21T20:39:27",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        5.0,
+        -9.7,
+        1001.2,
+        727.4
+       ]
+      ],
+      [
+       [
+        "coyote",
+        5.0,
+        -10.9,
+        994.9,
+        730.6
+       ]
+      ],
+      [
+       [
+        "coyote",
+        5.0,
+        -17.3,
+        637.5,
+        732.5
+       ]
+      ]
+     ],
+     "order": 15,
+     "answer": "Coyote",
+     "visit": 12
+    },
+    {
+     "id": "c1_16",
+     "file": "c1_16.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "8:39 PM",
+     "clock": "20:39:31",
+     "real": "2012-03-21T20:39:31",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        2.5,
+        -8.4,
+        581.7,
+        724.9
+       ]
+      ],
+      [
+       [
+        "coyote",
+        0.0,
+        175.3,
+        313.0,
+        544.3
+       ]
+      ],
+      [
+       [
+        "coyote",
+        6.3,
+        106.9,
+        272.5,
+        609.6
+       ]
+      ]
+     ],
+     "order": 16,
+     "answer": "Coyote",
+     "visit": 12
+    },
+    {
+     "id": "c1_17",
+     "file": "c1_17.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "1:46 AM",
+     "clock": "01:46:43",
+     "real": "2012-03-22T01:46:43",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        845.3,
+        317.3,
+        140.7,
+        111.5
+       ]
+      ],
+      [],
+      []
+     ],
+     "order": 17,
+     "answer": "Opossum",
+     "visit": 13
+    },
+    {
+     "id": "c1_18",
+     "file": "c1_18.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "4:06 AM",
+     "clock": "04:06:58",
+     "real": "2012-03-22T04:06:58",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        551.3,
+        356.6,
+        275.0,
+        181.2
+       ]
+      ],
+      [
+       [
+        "coyote",
+        681.8,
+        324.9,
+        259.8,
+        176.1
+       ]
+      ],
+      [
+       [
+        "coyote",
+        695.7,
+        303.4,
+        250.9,
+        209.1
+       ]
+      ]
+     ],
+     "order": 18,
+     "answer": "Coyote",
+     "visit": 14
+    },
+    {
+     "id": "c1_19",
+     "file": "c1_19.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 6,
+     "time": "8:26 AM",
+     "clock": "08:26:39",
+     "real": "2012-03-22T08:26:39",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        50.7,
+        359.1,
+        79.9,
+        64.7
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        258.5,
+        327.4,
+        64.7,
+        60.8
+       ]
+      ]
+     ],
+     "order": 19,
+     "answer": "Rabbit",
+     "visit": 15
+    },
+    {
+     "id": "c1_20",
+     "file": "c1_20.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "8:26 AM",
+     "clock": "08:26:49",
+     "real": "2012-03-22T08:26:49",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        403.0,
+        297.0,
+        96.3,
+        63.4
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        589.3,
+        237.5,
+        105.2,
+        77.3
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        636.2,
+        229.9,
+        97.6,
+        64.7
+       ]
+      ]
+     ],
+     "order": 20,
+     "answer": "Rabbit",
+     "visit": 15
+    },
+    {
+     "id": "c1_21",
+     "file": "c1_21.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "8:52 PM",
+     "clock": "20:52:50",
+     "real": "2012-03-23T20:52:50",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        349.8,
+        298.3,
+        154.6,
+        79.9
+       ]
+      ],
+      [
+       [
+        "opossum",
+        501.9,
+        257.7,
+        101.4,
+        69.7
+       ]
+      ],
+      [
+       [
+        "opossum",
+        569.0,
+        222.3,
+        114.1,
+        69.7
+       ]
+      ]
+     ],
+     "order": 21,
+     "answer": "Opossum",
+     "visit": 16
+    },
+    {
+     "id": "c1_22",
+     "file": "c1_22.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 8,
+     "time": "2:18 AM",
+     "clock": "02:18:09",
+     "real": "2012-03-24T02:18:09",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        788.3,
+        351.5,
+        138.1,
+        87.4
+       ]
+      ],
+      [],
+      []
+     ],
+     "order": 22,
+     "answer": "Opossum",
+     "visit": 17
+    },
+    {
+     "id": "c1_23",
+     "file": "c1_23.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 8,
+     "time": "3:44 AM",
+     "clock": "03:44:18",
+     "real": "2012-03-24T03:44:18",
+     "labels": [
+      "skunk"
+     ],
+     "boxes": [
+      [
+       [
+        "skunk",
+        628.6,
+        260.3,
+        107.7,
+        68.4
+       ]
+      ],
+      [],
+      []
+     ],
+     "order": 23,
+     "answer": "Skunk",
+     "visit": 18
+    },
+    {
+     "id": "c1_24",
+     "file": "c1_24.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 8,
+     "time": "4:26 AM",
+     "clock": "04:26:51",
+     "real": "2012-03-24T04:26:51",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [
+       [
+        "bobcat",
+        348.5,
+        252.7,
+        207.5,
+        117.2
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        621.0,
+        200.7,
+        139.4,
+        116.6
+       ]
+      ],
+      []
+     ],
+     "order": 24,
+     "answer": "Bobcat",
+     "visit": 19
+    },
+    {
+     "id": "c1_25",
+     "file": "c1_25.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 8,
+     "time": "8:33 AM",
+     "clock": "08:33:07",
+     "real": "2012-03-24T08:33:07",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        667.9,
+        317.3,
+        74.8,
+        71.0
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        817.4,
+        276.7,
+        84.9,
+        90.0
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        847.8,
+        250.1,
+        119.1,
+        87.4
+       ]
+      ]
+     ],
+     "order": 25,
+     "answer": "Rabbit",
+     "visit": 20
+    },
+    {
+     "id": "c1_26",
+     "file": "c1_26.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 8,
+     "time": "8:46 AM",
+     "clock": "08:46:22",
+     "real": "2012-03-24T08:46:22",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        859.3,
+        549.2,
+        90.0,
+        76.0
+       ]
+      ],
+      [],
+      []
+     ],
+     "order": 26,
+     "answer": "Rabbit",
+     "visit": 20
+    },
+    {
+     "id": "c1_27",
+     "file": "c1_27.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 8,
+     "time": "10:57 AM",
+     "clock": "10:57:34",
+     "real": "2012-03-24T10:57:34",
+     "labels": [
+      "bird"
+     ],
+     "boxes": [
+      [
+       [
+        "bird",
+        101.4,
+        362.9,
+        106.4,
+        96.3
+       ]
+      ],
+      [
+       [
+        "bird",
+        101.4,
+        373.1,
+        126.7,
+        87.4
+       ]
+      ],
+      [
+       [
+        "bird",
+        91.2,
+        374.4,
+        121.7,
+        79.9
+       ]
+      ]
+     ],
+     "order": 27,
+     "answer": "Bird",
+     "visit": 21
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "loc": "130",
+   "week_start": "2012-02-22 12:00:00",
+   "triggers": [
+    {
+     "id": "c2_01",
+     "file": "c2_01.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 1,
+     "time": "9:15 PM",
+     "clock": "21:15:33",
+     "real": "2012-02-22T21:15:33",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        512.0,
+        304.7,
+        167.3,
+        176.1
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        495.5,
+        359.1,
+        210.4,
+        129.3
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        564.0,
+        366.7,
+        181.2,
+        114.1
+       ]
+      ]
+     ],
+     "order": 1,
+     "answer": "Raccoon",
+     "visit": 22
+    },
+    {
+     "id": "c2_02",
+     "file": "c2_02.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 1,
+     "time": "9:15 PM",
+     "clock": "21:15:57",
+     "real": "2012-02-22T21:15:57",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        740.1,
+        378.1,
+        243.3,
+        130.5
+       ]
+      ],
+      [],
+      [
+       [
+        "raccoon",
+        762.9,
+        409.8,
+        237.0,
+        178.7
+       ]
+      ]
+     ],
+     "order": 2,
+     "answer": "Raccoon",
+     "visit": 22
+    },
+    {
+     "id": "c2_03",
+     "file": "c2_03.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 2,
+     "time": "12:05 AM",
+     "clock": "12:05:43",
+     "real": "2012-02-23T12:05:43",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        666.6,
+        359.1,
+        187.6,
+        141.9
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        632.4,
+        369.3,
+        220.5,
+        128.0
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        600.3,
+        374.8,
+        261.9,
+        130.9
+       ]
+      ]
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 3,
+     "answer": "Raccoon",
+     "visit": 23
+    },
+    {
+     "id": "c2_04",
+     "file": "c2_04.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 2,
+     "time": "12:05 AM",
+     "clock": "12:05:53",
+     "real": "2012-02-23T12:05:53",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        309.2,
+        488.4,
+        155.9,
+        204.1
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        364.7,
+        577.0,
+        210.8,
+        142.7
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        419.5,
+        610.0,
+        135.6,
+        109.6
+       ]
+      ]
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 4,
+     "answer": "Raccoon",
+     "visit": 23
+    },
+    {
+     "id": "c2_05",
+     "file": "c2_05.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "4:32 AM",
+     "clock": "04:32:36",
+     "real": "2012-02-24T04:32:36",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        500.6,
+        289.4,
+        160.9,
+        102.7
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        565.2,
+        242.5,
+        116.6,
+        182.5
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        605.8,
+        288.2,
+        122.9,
+        178.7
+       ]
+      ]
+     ],
+     "order": 5,
+     "answer": "Raccoon",
+     "visit": 24
+    },
+    {
+     "id": "c2_06",
+     "file": "c2_06.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "4:32 AM",
+     "clock": "04:32:40",
+     "real": "2012-02-24T04:32:40",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        695.7,
+        371.8,
+        130.5,
+        109.0
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        642.5,
+        304.7,
+        235.7,
+        247.1
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        680.5,
+        384.5,
+        150.8,
+        107.7
+       ]
+      ]
+     ],
+     "order": 6,
+     "answer": "Raccoon",
+     "visit": 24
+    },
+    {
+     "id": "c2_07",
+     "file": "c2_07.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "4:32 AM",
+     "clock": "04:32:44",
+     "real": "2012-02-24T04:32:44",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        708.4,
+        341.4,
+        233.2,
+        211.6
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        818.7,
+        388.3,
+        162.2,
+        171.1
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        839.0,
+        384.5,
+        168.6,
+        270.0
+       ]
+      ]
+     ],
+     "order": 7,
+     "answer": "Raccoon",
+     "visit": 24
+    },
+    {
+     "id": "c2_08",
+     "file": "c2_08.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "8:19 AM",
+     "clock": "08:19:12",
+     "real": "2012-02-24T08:19:12",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        519.6,
+        297.0,
+        181.2,
+        183.8
+       ]
+      ],
+      [
+       [
+        "coyote",
+        617.2,
+        332.5,
+        253.5,
+        163.5
+       ]
+      ],
+      [
+       [
+        "coyote",
+        695.7,
+        341.4,
+        281.3,
+        209.1
+       ]
+      ]
+     ],
+     "order": 8,
+     "answer": "Coyote",
+     "visit": 25
+    },
+    {
+     "id": "c2_09",
+     "file": "c2_09.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "8:19 AM",
+     "clock": "08:19:16",
+     "real": "2012-02-24T08:19:16",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        944.2,
+        414.9,
+        64.7,
+        291.5
+       ]
+      ],
+      [
+       [
+        "coyote",
+        656.5,
+        264.1,
+        81.1,
+        43.1
+       ]
+      ],
+      []
+     ],
+     "order": 9,
+     "answer": "Coyote",
+     "visit": 25
+    },
+    {
+     "id": "c2_10",
+     "file": "c2_10.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "2:26 PM",
+     "clock": "14:26:23",
+     "real": "2012-02-24T14:26:23",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        538.6,
+        554.3,
+        214.2,
+        149.6
+       ]
+      ],
+      [
+       [
+        "cat",
+        510.7,
+        494.8,
+        195.1,
+        200.2
+       ]
+      ],
+      [
+       [
+        "cat",
+        500.6,
+        484.6,
+        223.1,
+        219.3
+       ]
+      ]
+     ],
+     "order": 10,
+     "answer": "House cat",
+     "visit": 26
+    },
+    {
+     "id": "c2_11",
+     "file": "c2_11.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "5:17 AM",
+     "clock": "05:17:37",
+     "real": "2012-02-25T05:17:37",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [
+       [
+        "bobcat",
+        481.6,
+        280.5,
+        95.0,
+        148.3
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        521.5,
+        318.8,
+        102.0,
+        124.7
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        552.6,
+        356.6,
+        199.0,
+        128.0
+       ]
+      ]
+     ],
+     "order": 11,
+     "answer": "Bobcat",
+     "visit": 27
+    },
+    {
+     "id": "c2_12",
+     "file": "c2_12.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "5:17 AM",
+     "clock": "05:17:40",
+     "real": "2012-02-25T05:17:40",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [
+       [
+        "bobcat",
+        674.2,
+        371.8,
+        205.3,
+        141.9
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        657.7,
+        366.7,
+        202.8,
+        149.6
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        666.0,
+        369.9,
+        175.5,
+        135.6
+       ]
+      ]
+     ],
+     "order": 12,
+     "answer": "Bobcat",
+     "visit": 27
+    },
+    {
+     "id": "c2_13",
+     "file": "c2_13.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "5:17 AM",
+     "clock": "05:17:45",
+     "real": "2012-02-25T05:17:45",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [
+       [
+        "bobcat",
+        657.4,
+        371.5,
+        218.6,
+        141.0
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        757.9,
+        379.4,
+        196.4,
+        135.6
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        787.0,
+        381.9,
+        187.6,
+        126.7
+       ]
+      ]
+     ],
+     "order": 13,
+     "answer": "Bobcat",
+     "visit": 27
+    },
+    {
+     "id": "c2_14",
+     "file": "c2_14.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "5:17 AM",
+     "clock": "05:17:48",
+     "real": "2012-02-25T05:17:48",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [
+       [
+        "bobcat",
+        836.4,
+        385.7,
+        177.4,
+        145.7
+       ]
+      ],
+      [],
+      []
+     ],
+     "order": 14,
+     "answer": "Bobcat",
+     "visit": 27
+    },
+    {
+     "id": "c2_15",
+     "file": "c2_15.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "10:01 AM",
+     "clock": "10:01:06",
+     "real": "2012-02-25T10:01:06",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        705.9,
+        323.0,
+        126.1,
+        147.0
+       ]
+      ],
+      [
+       [
+        "coyote",
+        699.6,
+        285.6,
+        71.0,
+        131.8
+       ]
+      ],
+      [
+       [
+        "coyote",
+        657.7,
+        273.0,
+        97.6,
+        102.7
+       ]
+      ]
+     ],
+     "order": 15,
+     "answer": "Coyote",
+     "visit": 28
+    },
+    {
+     "id": "c2_16",
+     "file": "c2_16.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "10:01 AM",
+     "clock": "10:01:09",
+     "real": "2012-02-25T10:01:09",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 16,
+     "answer": "Coyote",
+     "visit": 28
+    },
+    {
+     "id": "c2_17",
+     "file": "c2_17.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "7:19 PM",
+     "clock": "19:19:37",
+     "real": "2012-02-25T19:19:37",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        370.0,
+        569.5,
+        447.4,
+        150.2
+       ]
+      ],
+      [],
+      []
+     ],
+     "order": 17,
+     "answer": "Coyote",
+     "visit": 29
+    },
+    {
+     "id": "c2_18",
+     "file": "c2_18.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "12:25 PM",
+     "clock": "12:25:01",
+     "real": "2012-02-26T12:25:01",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [
+       [
+        "bobcat",
+        474.0,
+        274.2,
+        109.0,
+        139.4
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        517.1,
+        321.1,
+        119.1,
+        143.2
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        546.2,
+        342.7,
+        215.4,
+        144.5
+       ]
+      ]
+     ],
+     "order": 18,
+     "answer": "Bobcat",
+     "visit": 30
+    },
+    {
+     "id": "c2_19",
+     "file": "c2_19.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "12:25 PM",
+     "clock": "12:25:04",
+     "real": "2012-02-26T12:25:04",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [
+       [
+        "bobcat",
+        788.3,
+        371.8,
+        210.4,
+        230.6
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        882.1,
+        423.8,
+        125.4,
+        178.7
+       ]
+      ],
+      []
+     ],
+     "order": 19,
+     "answer": "Bobcat",
+     "visit": 30
+    },
+    {
+     "id": "c2_20",
+     "file": "c2_20.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "12:08 AM",
+     "clock": "12:08:59",
+     "real": "2012-02-27T12:08:59",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        304.2,
+        516.3,
+        190.1,
+        98.9
+       ]
+      ],
+      [
+       [
+        "opossum",
+        262.3,
+        503.3,
+        147.3,
+        94.4
+       ]
+      ],
+      [
+       [
+        "opossum",
+        253.5,
+        497.3,
+        167.9,
+        80.5
+       ]
+      ]
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 20,
+     "answer": "Opossum",
+     "visit": 31
+    },
+    {
+     "id": "c2_21",
+     "file": "c2_21.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "11:49 AM",
+     "clock": "11:49:35",
+     "real": "2012-02-28T11:49:35",
+     "labels": [
+      "squirrel"
+     ],
+     "boxes": [
+      [
+       [
+        "squirrel",
+        513.7,
+        364.4,
+        69.9,
+        62.4
+       ]
+      ],
+      [
+       [
+        "squirrel",
+        538.6,
+        387.0,
+        76.7,
+        64.7
+       ]
+      ],
+      [
+       [
+        "squirrel",
+        579.3,
+        424.3,
+        78.8,
+        52.7
+       ]
+      ]
+     ],
+     "order": 21,
+     "answer": "Squirrel",
+     "visit": 32
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "loc": "94",
+   "week_start": "2013-11-04 12:00:00",
+   "triggers": [
+    {
+     "id": "c3_01",
+     "file": "c3_01.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "6:03 AM",
+     "clock": "06:03:57",
+     "real": "2013-11-06T06:03:57",
+     "labels": [
+      "empty"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 1,
+     "answer": "Nothing",
+     "visit": null
+    },
+    {
+     "id": "c3_02",
+     "file": "c3_02.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "6:04 AM",
+     "clock": "06:04:01",
+     "real": "2013-11-06T06:04:01",
+     "labels": [
+      "empty"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 2,
+     "answer": "Nothing",
+     "visit": null
+    },
+    {
+     "id": "c3_03",
+     "file": "c3_03.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "8:31 AM",
+     "clock": "08:31:23",
+     "real": "2013-11-06T08:31:23",
+     "labels": [
+      "bird"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 3,
+     "answer": "Bird",
+     "visit": 33
+    },
+    {
+     "id": "c3_04",
+     "file": "c3_04.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "4:58 PM",
+     "clock": "16:58:14",
+     "real": "2013-11-06T16:58:14",
+     "labels": [
+      "empty"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 4,
+     "answer": "Nothing",
+     "visit": null
+    },
+    {
+     "id": "c3_05",
+     "file": "c3_05.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "9:13 AM",
+     "clock": "09:13:45",
+     "real": "2013-11-07T09:13:45",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 5,
+     "answer": "Coyote",
+     "visit": 34
+    },
+    {
+     "id": "c3_06",
+     "file": "c3_06.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "6:06 AM",
+     "clock": "06:06:07",
+     "real": "2013-11-08T06:06:07",
+     "labels": [
+      "bird"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 6,
+     "answer": "Bird",
+     "visit": 35
+    },
+    {
+     "id": "c3_25",
+     "file": "c3_25.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "12:34 AM",
+     "clock": "12:34:37",
+     "real": "2013-11-09T12:34:37",
+     "labels": [
+      "fox"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 7,
+     "answer": "Fox",
+     "visit": 36
+    },
+    {
+     "id": "c3_26",
+     "file": "c3_26.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 6,
+     "time": "12:34 AM",
+     "clock": "12:34:41",
+     "real": "2013-11-09T12:34:41",
+     "labels": [
+      "fox"
+     ],
+     "boxes": [
+      [],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 8,
+     "answer": "Fox",
+     "visit": 36
+    },
+    {
+     "id": "c3_27",
+     "file": "c3_27.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 6,
+     "time": "12:34 AM",
+     "clock": "12:34:45",
+     "real": "2013-11-09T12:34:45",
+     "labels": [
+      "fox"
+     ],
+     "boxes": [
+      [],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 9,
+     "answer": "Fox",
+     "visit": 36
+    },
+    {
+     "id": "c3_28",
+     "file": "c3_28.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "12:34 AM",
+     "clock": "12:34:53",
+     "real": "2013-11-09T12:34:53",
+     "labels": [
+      "fox"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 10,
+     "answer": "Fox",
+     "visit": 36
+    },
+    {
+     "id": "c3_29",
+     "file": "c3_29.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "12:34 AM",
+     "clock": "12:34:56",
+     "real": "2013-11-09T12:34:56",
+     "labels": [
+      "fox"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 11,
+     "answer": "Fox",
+     "visit": 36
+    },
+    {
+     "id": "c3_30",
+     "file": "c3_30.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "12:35 AM",
+     "clock": "12:35:01",
+     "real": "2013-11-09T12:35:01",
+     "labels": [
+      "fox"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 12,
+     "answer": "Fox",
+     "visit": 36
+    },
+    {
+     "id": "c3_31",
+     "file": "c3_31.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "12:35 AM",
+     "clock": "12:35:05",
+     "real": "2013-11-09T12:35:05",
+     "labels": [
+      "fox"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 13,
+     "answer": "Fox",
+     "visit": 36
+    },
+    {
+     "id": "c3_32",
+     "file": "c3_32.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "12:35 AM",
+     "clock": "12:35:08",
+     "real": "2013-11-09T12:35:08",
+     "labels": [
+      "fox"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 14,
+     "answer": "Fox",
+     "visit": 36
+    },
+    {
+     "id": "c3_33",
+     "file": "c3_33.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "12:35 AM",
+     "clock": "12:35:11",
+     "real": "2013-11-09T12:35:11",
+     "labels": [
+      "fox"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 15,
+     "answer": "Fox",
+     "visit": 36
+    },
+    {
+     "id": "c3_07",
+     "file": "c3_07.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:00 AM",
+     "clock": "07:00:24",
+     "real": "2013-11-09T07:00:24",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 16,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_08",
+     "file": "c3_08.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:00 AM",
+     "clock": "07:00:29",
+     "real": "2013-11-09T07:00:29",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 17,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_09",
+     "file": "c3_09.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:00 AM",
+     "clock": "07:00:39",
+     "real": "2013-11-09T07:00:39",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 18,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_10",
+     "file": "c3_10.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:00 AM",
+     "clock": "07:00:43",
+     "real": "2013-11-09T07:00:43",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 19,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_11",
+     "file": "c3_11.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:00 AM",
+     "clock": "07:00:46",
+     "real": "2013-11-09T07:00:46",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 20,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_12",
+     "file": "c3_12.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:03 AM",
+     "clock": "07:03:13",
+     "real": "2013-11-09T07:03:13",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 21,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_13",
+     "file": "c3_13.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:04 AM",
+     "clock": "07:04:16",
+     "real": "2013-11-09T07:04:16",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 22,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_14",
+     "file": "c3_14.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:04 AM",
+     "clock": "07:04:20",
+     "real": "2013-11-09T07:04:20",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 23,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_15",
+     "file": "c3_15.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:04 AM",
+     "clock": "07:04:32",
+     "real": "2013-11-09T07:04:32",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 24,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_16",
+     "file": "c3_16.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:04 AM",
+     "clock": "07:04:36",
+     "real": "2013-11-09T07:04:36",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 25,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_17",
+     "file": "c3_17.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:04 AM",
+     "clock": "07:04:39",
+     "real": "2013-11-09T07:04:39",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 26,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_18",
+     "file": "c3_18.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:07 AM",
+     "clock": "07:07:23",
+     "real": "2013-11-09T07:07:23",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 27,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_19",
+     "file": "c3_19.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:07 AM",
+     "clock": "07:07:27",
+     "real": "2013-11-09T07:07:27",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 28,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_20",
+     "file": "c3_20.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:07 AM",
+     "clock": "07:07:30",
+     "real": "2013-11-09T07:07:30",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 29,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_21",
+     "file": "c3_21.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:08 AM",
+     "clock": "07:08:11",
+     "real": "2013-11-09T07:08:11",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      []
+     ],
+     "order": 30,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_22",
+     "file": "c3_22.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:09 AM",
+     "clock": "07:09:55",
+     "real": "2013-11-09T07:09:55",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 31,
+     "answer": "Bobcat",
+     "visit": 37
+    },
+    {
+     "id": "c3_23",
+     "file": "c3_23.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:21 AM",
+     "clock": "07:21:15",
+     "real": "2013-11-09T07:21:15",
+     "labels": [
+      "bird"
+     ],
+     "boxes": [
+      [],
+      []
+     ],
+     "order": 32,
+     "answer": "Bird",
+     "visit": 38
+    },
+    {
+     "id": "c3_24",
+     "file": "c3_24.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "7:24 AM",
+     "clock": "07:24:24",
+     "real": "2013-11-09T07:24:24",
+     "labels": [
+      "empty"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 33,
+     "answer": "Nothing",
+     "visit": null
+    },
+    {
+     "id": "c3_34",
+     "file": "c3_34.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "7:33 AM",
+     "clock": "07:33:51",
+     "real": "2013-11-10T07:33:51",
+     "labels": [
+      "empty"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 34,
+     "answer": "Nothing",
+     "visit": null
+    },
+    {
+     "id": "c3_35",
+     "file": "c3_35.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "11:40 AM",
+     "clock": "11:40:25",
+     "real": "2013-11-10T11:40:25",
+     "labels": [
+      "bird"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 35,
+     "answer": "Bird",
+     "visit": 39
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "loc": "122",
+   "week_start": "2014-10-12 12:00:00",
+   "triggers": [
+    {
+     "id": "c4_01",
+     "file": "c4_01.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 6,
+     "time": "6:11 PM",
+     "clock": "18:11:19",
+     "real": "2014-10-17T18:11:19",
+     "labels": [
+      "deer"
+     ],
+     "boxes": [
+      [],
+      []
+     ],
+     "order": 1,
+     "answer": "Deer",
+     "visit": 40
+    },
+    {
+     "id": "c4_02",
+     "file": "c4_02.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "6:11 PM",
+     "clock": "18:11:22",
+     "real": "2014-10-17T18:11:22",
+     "labels": [
+      "deer"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 2,
+     "answer": "Deer",
+     "visit": 40
+    },
+    {
+     "id": "c4_03",
+     "file": "c4_03.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "6:11 PM",
+     "clock": "18:11:27",
+     "real": "2014-10-17T18:11:27",
+     "labels": [
+      "deer"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 3,
+     "answer": "Deer",
+     "visit": 40
+    },
+    {
+     "id": "c4_04",
+     "file": "c4_04.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "6:11 PM",
+     "clock": "18:11:31",
+     "real": "2014-10-17T18:11:31",
+     "labels": [
+      "deer"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 4,
+     "answer": "Deer",
+     "visit": 40
+    },
+    {
+     "id": "c4_05",
+     "file": "c4_05.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 7,
+     "time": "3:35 AM",
+     "clock": "03:35:52",
+     "real": "2014-10-18T03:35:52",
+     "labels": [
+      "mountain_lion"
+     ],
+     "boxes": [
+      [],
+      []
+     ],
+     "order": 5,
+     "answer": "Mountain lion",
+     "visit": 41
+    },
+    {
+     "id": "c4_06",
+     "file": "c4_06.jpg",
+     "frames": 1,
+     "fw": 1014,
+     "day": 7,
+     "time": "3:35 AM",
+     "clock": "03:35:53",
+     "real": "2014-10-18T03:35:53",
+     "labels": [
+      "mountain_lion"
+     ],
+     "boxes": [
+      []
+     ],
+     "order": 6,
+     "answer": "Mountain lion",
+     "visit": 41
+    },
+    {
+     "id": "c4_07",
+     "file": "c4_07.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "3:35 AM",
+     "clock": "03:35:54",
+     "real": "2014-10-18T03:35:54",
+     "labels": [
+      "mountain_lion"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 7,
+     "answer": "Mountain lion",
+     "visit": 41
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "loc": "61",
+   "week_start": "2013-08-01 12:00:00",
+   "triggers": [
+    {
+     "id": "c5_01",
+     "file": "c5_01.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 1,
+     "time": "12:32 AM",
+     "clock": "12:32:42",
+     "real": "2013-08-01T12:32:42",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 1,
+     "answer": "Bobcat",
+     "visit": 42
+    },
+    {
+     "id": "c5_02",
+     "file": "c5_02.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 1,
+     "time": "2:51 PM",
+     "clock": "14:51:52",
+     "real": "2013-08-01T14:51:52",
+     "labels": [
+      "empty"
+     ],
+     "boxes": [
+      [],
+      []
+     ],
+     "order": 2,
+     "answer": "Nothing",
+     "visit": null
+    },
+    {
+     "id": "c5_03",
+     "file": "c5_03.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 2,
+     "time": "7:24 AM",
+     "clock": "07:24:07",
+     "real": "2013-08-02T07:24:07",
+     "labels": [
+      "bird"
+     ],
+     "boxes": [
+      [
+       [
+        "bird",
+        476.6,
+        356.2,
+        108.3,
+        94.9
+       ]
+      ],
+      [
+       [
+        "bird",
+        264.1,
+        401.4,
+        123.2,
+        100.6
+       ]
+      ],
+      [
+       [
+        "bird",
+        186.3,
+        402.2,
+        164.8,
+        90.0
+       ]
+      ]
+     ],
+     "order": 3,
+     "answer": "Bird",
+     "visit": 43
+    },
+    {
+     "id": "c5_04",
+     "file": "c5_04.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 2,
+     "time": "7:24 AM",
+     "clock": "07:24:10",
+     "real": "2013-08-02T07:24:10",
+     "labels": [
+      "bird"
+     ],
+     "boxes": [
+      [],
+      [
+       [
+        "bird",
+        310.8,
+        133.6,
+        63.4,
+        59.4
+       ]
+      ],
+      [
+       [
+        "bird",
+        320.6,
+        131.0,
+        47.5,
+        57.7
+       ]
+      ]
+     ],
+     "order": 4,
+     "answer": "Bird",
+     "visit": 43
+    },
+    {
+     "id": "c5_05",
+     "file": "c5_05.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 2,
+     "time": "7:24 AM",
+     "clock": "07:24:29",
+     "real": "2013-08-02T07:24:29",
+     "labels": [
+      "bird"
+     ],
+     "boxes": [
+      [
+       [
+        "bird",
+        45.6,
+        413.6,
+        152.1,
+        103.9
+       ]
+      ],
+      [],
+      []
+     ],
+     "order": 5,
+     "answer": "Bird",
+     "visit": 43
+    },
+    {
+     "id": "c5_06",
+     "file": "c5_06.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 2,
+     "time": "7:30 AM",
+     "clock": "07:30:58",
+     "real": "2013-08-02T07:30:58",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        168.8,
+        589.9,
+        272.5,
+        129.9
+       ]
+      ],
+      [],
+      []
+     ],
+     "order": 6,
+     "answer": "Rabbit",
+     "visit": 44
+    },
+    {
+     "id": "c5_07",
+     "file": "c5_07.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 2,
+     "time": "9:52 AM",
+     "clock": "09:52:57",
+     "real": "2013-08-02T09:52:57",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        292.8,
+        520.1,
+        177.4,
+        199.6
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        138.1,
+        554.3,
+        299.1,
+        163.5
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        175.2,
+        525.1,
+        224.0,
+        194.6
+       ]
+      ]
+     ],
+     "order": 7,
+     "answer": "Rabbit",
+     "visit": 45
+    },
+    {
+     "id": "c5_08",
+     "file": "c5_08.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 2,
+     "time": "9:53 AM",
+     "clock": "09:53:02",
+     "real": "2013-08-02T09:53:02",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [],
+      []
+     ],
+     "order": 8,
+     "answer": "Rabbit",
+     "visit": 45
+    },
+    {
+     "id": "c5_09",
+     "file": "c5_09.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 2,
+     "time": "12:04 PM",
+     "clock": "12:04:05",
+     "real": "2013-08-02T12:04:05",
+     "labels": [
+      "bird"
+     ],
+     "boxes": [
+      [
+       [
+        "bird",
+        842.8,
+        390.8,
+        101.4,
+        115.3
+       ]
+      ],
+      [
+       [
+        "bird",
+        852.9,
+        400.9,
+        101.4,
+        109.0
+       ]
+      ],
+      [
+       [
+        "bird",
+        904.9,
+        407.3,
+        105.2,
+        141.9
+       ]
+      ]
+     ],
+     "order": 9,
+     "answer": "Bird",
+     "visit": 46
+    },
+    {
+     "id": "c5_12",
+     "file": "c5_12.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "12:56 AM",
+     "clock": "12:56:35",
+     "real": "2013-08-03T12:56:35",
+     "labels": [
+      "rodent"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 10,
+     "answer": "Mouse or rat",
+     "visit": 47
+    },
+    {
+     "id": "c5_10",
+     "file": "c5_10.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "9:36 AM",
+     "clock": "09:36:46",
+     "real": "2013-08-03T09:36:46",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        735.0,
+        319.9,
+        69.7,
+        102.7
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        704.7,
+        321.1,
+        53.2,
+        81.1
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        696.4,
+        322.4,
+        64.0,
+        82.4
+       ]
+      ]
+     ],
+     "order": 11,
+     "answer": "Rabbit",
+     "visit": 48
+    },
+    {
+     "id": "c5_11",
+     "file": "c5_11.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "10:09 AM",
+     "clock": "10:09:54",
+     "real": "2013-08-03T10:09:54",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 12,
+     "answer": "Rabbit",
+     "visit": 49
+    },
+    {
+     "id": "c5_13",
+     "file": "c5_13.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "5:32 AM",
+     "clock": "05:32:14",
+     "real": "2013-08-04T05:32:14",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [],
+      [
+       [
+        "bobcat",
+        753.0,
+        284.6,
+        54.4,
+        84.6
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        750.2,
+        278.0,
+        55.2,
+        94.2
+       ]
+      ]
+     ],
+     "order": 13,
+     "answer": "Bobcat",
+     "visit": 50
+    },
+    {
+     "id": "c5_14",
+     "file": "c5_14.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "5:33 AM",
+     "clock": "05:33:11",
+     "real": "2013-08-04T05:33:11",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [
+       [
+        "bobcat",
+        730.0,
+        278.0,
+        148.3,
+        193.9
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        733.8,
+        279.3,
+        157.1,
+        172.4
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        722.4,
+        279.3,
+        182.5,
+        173.6
+       ]
+      ]
+     ],
+     "order": 14,
+     "answer": "Bobcat",
+     "visit": 50
+    },
+    {
+     "id": "c5_15",
+     "file": "c5_15.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "5:33 AM",
+     "clock": "05:33:15",
+     "real": "2013-08-04T05:33:15",
+     "labels": [
+      "bobcat"
+     ],
+     "boxes": [
+      [
+       [
+        "bobcat",
+        797.1,
+        262.8,
+        215.4,
+        240.8
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        835.1,
+        281.8,
+        177.4,
+        199.0
+       ]
+      ],
+      [
+       [
+        "bobcat",
+        892.2,
+        285.6,
+        120.4,
+        226.8
+       ]
+      ]
+     ],
+     "order": 15,
+     "answer": "Bobcat",
+     "visit": 50
+    },
+    {
+     "id": "c5_16",
+     "file": "c5_16.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "7:00 AM",
+     "clock": "07:00:17",
+     "real": "2013-08-05T07:00:17",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        375.1,
+        158.9,
+        399.2,
+        297.8
+       ]
+      ],
+      [
+       [
+        "coyote",
+        276.3,
+        127.2,
+        420.7,
+        314.3
+       ]
+      ],
+      [
+       [
+        "coyote",
+        280.1,
+        87.9,
+        423.3,
+        357.4
+       ]
+      ]
+     ],
+     "order": 16,
+     "answer": "Coyote",
+     "visit": 51
+    },
+    {
+     "id": "c5_17",
+     "file": "c5_17.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "7:00 AM",
+     "clock": "07:00:21",
+     "real": "2013-08-05T07:00:21",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        379.8,
+        174.5,
+        402.2,
+        276.7
+       ]
+      ],
+      [
+       [
+        "coyote",
+        515.8,
+        184.3,
+        157.1,
+        338.4
+       ]
+      ],
+      [
+       [
+        "coyote",
+        389.1,
+        191.8,
+        302.9,
+        392.9
+       ]
+      ]
+     ],
+     "order": 17,
+     "answer": "Coyote",
+     "visit": 51
+    },
+    {
+     "id": "c5_18",
+     "file": "c5_18.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 5,
+     "time": "7:00 AM",
+     "clock": "07:00:24",
+     "real": "2013-08-05T07:00:24",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        2.5,
+        215.9,
+        570.3,
+        503.8
+       ]
+      ],
+      []
+     ],
+     "order": 18,
+     "answer": "Coyote",
+     "visit": 51
+    },
+    {
+     "id": "c5_19",
+     "file": "c5_19.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "7:00 AM",
+     "clock": "07:00:59",
+     "real": "2013-08-05T07:00:59",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        0.0,
+        140.5,
+        525.9,
+        579.1
+       ]
+      ],
+      [
+       [
+        "coyote",
+        149.6,
+        171.6,
+        557.6,
+        513.3
+       ]
+      ],
+      [
+       [
+        "coyote",
+        541.1,
+        170.3,
+        176.1,
+        403.0
+       ]
+      ]
+     ],
+     "order": 19,
+     "answer": "Coyote",
+     "visit": 51
+    },
+    {
+     "id": "c5_20",
+     "file": "c5_20.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 5,
+     "time": "7:01 AM",
+     "clock": "07:01:02",
+     "real": "2013-08-05T07:01:02",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        605.8,
+        196.9,
+        176.1,
+        247.1
+       ]
+      ],
+      [
+       [
+        "coyote",
+        699.6,
+        191.8,
+        114.1,
+        218.0
+       ]
+      ]
+     ],
+     "order": 20,
+     "answer": "Coyote",
+     "visit": 51
+    },
+    {
+     "id": "c5_21",
+     "file": "c5_21.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "7:01 AM",
+     "clock": "07:01:27",
+     "real": "2013-08-05T07:01:27",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        638.7,
+        248.9,
+        134.4,
+        155.9
+       ]
+      ],
+      [
+       [
+        "coyote",
+        614.0,
+        262.8,
+        95.0,
+        110.9
+       ]
+      ],
+      []
+     ],
+     "order": 21,
+     "answer": "Coyote",
+     "visit": 51
+    },
+    {
+     "id": "c5_22",
+     "file": "c5_22.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 5,
+     "time": "7:25 AM",
+     "clock": "07:25:54",
+     "real": "2013-08-05T07:25:54",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        728.7,
+        255.2,
+        79.9,
+        125.4
+       ]
+      ],
+      []
+     ],
+     "order": 22,
+     "answer": "Coyote",
+     "visit": 51
+    },
+    {
+     "id": "c5_23",
+     "file": "c5_23.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "11:57 AM",
+     "clock": "11:57:13",
+     "real": "2013-08-05T11:57:13",
+     "labels": [
+      "empty"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 23,
+     "answer": "Nothing",
+     "visit": null
+    },
+    {
+     "id": "c5_24",
+     "file": "c5_24.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "11:26 AM",
+     "clock": "11:26:40",
+     "real": "2013-08-07T11:26:40",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        784.5,
+        365.4,
+        74.8,
+        103.9
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        785.4,
+        357.9,
+        108.9,
+        100.6
+       ]
+      ],
+      []
+     ],
+     "order": 24,
+     "answer": "Rabbit",
+     "visit": 52
+    },
+    {
+     "id": "c5_25",
+     "file": "c5_25.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "11:26 AM",
+     "clock": "11:26:55",
+     "real": "2013-08-07T11:26:55",
+     "labels": [
+      "rabbit"
+     ],
+     "boxes": [
+      [
+       [
+        "rabbit",
+        684.4,
+        389.6,
+        149.6,
+        128.0
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        565.2,
+        430.1,
+        144.5,
+        119.1
+       ]
+      ],
+      [
+       [
+        "rabbit",
+        237.0,
+        535.3,
+        224.3,
+        181.2
+       ]
+      ]
+     ],
+     "order": 25,
+     "answer": "Rabbit",
+     "visit": 52
+    },
+    {
+     "id": "c5_26",
+     "file": "c5_26.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "2:28 PM",
+     "clock": "14:28:36",
+     "real": "2013-08-07T14:28:36",
+     "labels": [
+      "bird"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 26,
+     "answer": "Bird",
+     "visit": 53
+    },
+    {
+     "id": "c5_27",
+     "file": "c5_27.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 8,
+     "time": "8:26 AM",
+     "clock": "08:26:18",
+     "real": "2013-08-08T08:26:18",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [],
+      [
+       [
+        "coyote",
+        572.8,
+        195.6,
+        125.4,
+        301.6
+       ]
+      ],
+      [
+       [
+        "coyote",
+        321.9,
+        209.6,
+        373.9,
+        393.5
+       ]
+      ]
+     ],
+     "order": 27,
+     "answer": "Coyote",
+     "visit": 54
+    },
+    {
+     "id": "c5_28",
+     "file": "c5_28.jpg",
+     "frames": 1,
+     "fw": 1014,
+     "day": 8,
+     "time": "8:26 AM",
+     "clock": "08:26:20",
+     "real": "2013-08-08T08:26:20",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      [
+       [
+        "coyote",
+        1.3,
+        229.9,
+        519.6,
+        482.9
+       ]
+      ]
+     ],
+     "order": 28,
+     "answer": "Coyote",
+     "visit": 54
+    },
+    {
+     "id": "c5_29",
+     "file": "c5_29.jpg",
+     "frames": 1,
+     "fw": 1014,
+     "day": 8,
+     "time": "8:26 AM",
+     "clock": "08:26:21",
+     "real": "2013-08-08T08:26:21",
+     "labels": [
+      "coyote"
+     ],
+     "boxes": [
+      []
+     ],
+     "order": 29,
+     "answer": "Coyote",
+     "visit": 54
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "loc": "33",
+   "week_start": "2011-04-16 12:00:00",
+   "triggers": [
+    {
+     "id": "c6_01",
+     "file": "c6_01.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 1,
+     "time": "12:28 AM",
+     "clock": "12:28:57",
+     "real": "2011-04-16T12:28:57",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        93.8,
+        331.2,
+        191.4,
+        101.4
+       ]
+      ],
+      [
+       [
+        "opossum",
+        109.0,
+        327.4,
+        221.8,
+        124.2
+       ]
+      ],
+      [
+       [
+        "opossum",
+        133.1,
+        323.7,
+        219.3,
+        109.0
+       ]
+      ]
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 1,
+     "answer": "Opossum",
+     "visit": 55
+    },
+    {
+     "id": "c6_02",
+     "file": "c6_02.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 1,
+     "time": "12:29 AM",
+     "clock": "12:29:01",
+     "real": "2011-04-16T12:29:01",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        230.6,
+        317.3,
+        214.2,
+        114.1
+       ]
+      ],
+      [
+       [
+        "opossum",
+        306.7,
+        328.7,
+        197.7,
+        114.1
+       ]
+      ],
+      [
+       [
+        "opossum",
+        351.0,
+        318.6,
+        193.9,
+        109.0
+       ]
+      ]
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 2,
+     "answer": "Opossum",
+     "visit": 55
+    },
+    {
+     "id": "c6_03",
+     "file": "c6_03.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 1,
+     "time": "12:29 AM",
+     "clock": "12:29:05",
+     "real": "2011-04-16T12:29:05",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        509.5,
+        303.4,
+        188.8,
+        88.7
+       ]
+      ],
+      [
+       [
+        "opossum",
+        555.1,
+        300.8,
+        183.8,
+        87.4
+       ]
+      ],
+      [
+       [
+        "opossum",
+        635.0,
+        297.0,
+        119.8,
+        78.6
+       ]
+      ]
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 3,
+     "answer": "Opossum",
+     "visit": 55
+    },
+    {
+     "id": "c6_04",
+     "file": "c6_04.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 1,
+     "time": "10:20 PM",
+     "clock": "22:20:54",
+     "real": "2011-04-16T22:20:54",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        572.8,
+        283.1,
+        98.9,
+        216.7
+       ]
+      ],
+      [
+       [
+        "cat",
+        553.8,
+        270.4,
+        119.1,
+        157.1
+       ]
+      ],
+      [
+       [
+        "cat",
+        557.6,
+        267.9,
+        125.4,
+        172.4
+       ]
+      ]
+     ],
+     "order": 4,
+     "answer": "House cat",
+     "visit": 56
+    },
+    {
+     "id": "c6_05",
+     "file": "c6_05.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 2,
+     "time": "5:11 AM",
+     "clock": "05:11:08",
+     "real": "2011-04-17T05:11:08",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        588.0,
+        286.9,
+        82.4,
+        178.7
+       ]
+      ],
+      [
+       [
+        "cat",
+        534.8,
+        272.3,
+        113.4,
+        113.4
+       ]
+      ],
+      [
+       [
+        "cat",
+        539.9,
+        275.5,
+        81.1,
+        121.7
+       ]
+      ]
+     ],
+     "order": 5,
+     "answer": "House cat",
+     "visit": 57
+    },
+    {
+     "id": "c6_06",
+     "file": "c6_06.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 2,
+     "time": "9:20 PM",
+     "clock": "21:20:25",
+     "real": "2011-04-17T21:20:25",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        297.8,
+        295.7,
+        111.5,
+        214.2
+       ]
+      ],
+      [
+       [
+        "cat",
+        297.8,
+        292.0,
+        115.3,
+        205.3
+       ]
+      ],
+      [
+       [
+        "cat",
+        290.2,
+        274.2,
+        130.5,
+        230.6
+       ]
+      ]
+     ],
+     "order": 6,
+     "answer": "House cat",
+     "visit": 58
+    },
+    {
+     "id": "c6_07",
+     "file": "c6_07.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 2,
+     "time": "9:20 PM",
+     "clock": "21:20:28",
+     "real": "2011-04-17T21:20:28",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        114.1,
+        292.0,
+        270.0,
+        119.1
+       ]
+      ],
+      [
+       [
+        "cat",
+        43.1,
+        300.8,
+        250.9,
+        120.4
+       ]
+      ],
+      [
+       [
+        "cat",
+        21.5,
+        285.6,
+        166.0,
+        121.7
+       ]
+      ]
+     ],
+     "order": 7,
+     "answer": "House cat",
+     "visit": 58
+    },
+    {
+     "id": "c6_08",
+     "file": "c6_08.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "5:35 AM",
+     "clock": "05:35:34",
+     "real": "2011-04-18T05:35:34",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        191.4,
+        275.5,
+        212.9,
+        138.1
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        191.4,
+        284.4,
+        210.4,
+        176.1
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        257.3,
+        293.2,
+        155.9,
+        220.5
+       ]
+      ]
+     ],
+     "order": 8,
+     "answer": "Raccoon",
+     "visit": 59
+    },
+    {
+     "id": "c6_09",
+     "file": "c6_09.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "5:35 AM",
+     "clock": "05:35:44",
+     "real": "2011-04-18T05:35:44",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        1.3,
+        368.0,
+        157.1,
+        160.9
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        0.0,
+        379.4,
+        185.0,
+        173.6
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        2.5,
+        374.4,
+        183.8,
+        180.0
+       ]
+      ]
+     ],
+     "order": 9,
+     "answer": "Raccoon",
+     "visit": 59
+    },
+    {
+     "id": "c6_10",
+     "file": "c6_10.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 3,
+     "time": "5:35 AM",
+     "clock": "05:35:48",
+     "real": "2011-04-18T05:35:48",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        16.5,
+        314.8,
+        177.4,
+        201.5
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        172.4,
+        290.7,
+        234.5,
+        153.4
+       ]
+      ]
+     ],
+     "order": 10,
+     "answer": "Raccoon",
+     "visit": 59
+    },
+    {
+     "id": "c6_11",
+     "file": "c6_11.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "5:35 AM",
+     "clock": "05:35:52",
+     "real": "2011-04-18T05:35:52",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        375.1,
+        488.4,
+        112.8,
+        229.4
+       ]
+      ],
+      [],
+      []
+     ],
+     "order": 11,
+     "answer": "Raccoon",
+     "visit": 59
+    },
+    {
+     "id": "c6_12",
+     "file": "c6_12.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 3,
+     "time": "7:22 PM",
+     "clock": "19:22:15",
+     "real": "2011-04-18T19:22:15",
+     "labels": [
+      "empty"
+     ],
+     "boxes": [
+      [],
+      []
+     ],
+     "order": 12,
+     "answer": "Nothing",
+     "visit": null
+    },
+    {
+     "id": "c6_13",
+     "file": "c6_13.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 3,
+     "time": "10:26 PM",
+     "clock": "22:26:51",
+     "real": "2011-04-18T22:26:51",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        268.7,
+        307.2,
+        138.1,
+        192.6
+       ]
+      ],
+      [
+       [
+        "cat",
+        226.8,
+        304.7,
+        177.4,
+        155.9
+       ]
+      ],
+      [
+       [
+        "cat",
+        160.9,
+        308.4,
+        237.0,
+        130.5
+       ]
+      ]
+     ],
+     "order": 13,
+     "answer": "House cat",
+     "visit": 60
+    },
+    {
+     "id": "c6_17",
+     "file": "c6_17.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "12:01 AM",
+     "clock": "12:01:07",
+     "real": "2011-04-19T12:01:07",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        471.4,
+        313.5,
+        139.4,
+        68.4
+       ]
+      ],
+      [
+       [
+        "opossum",
+        359.9,
+        322.4,
+        180.0,
+        112.8
+       ]
+      ],
+      [
+       [
+        "opossum",
+        277.5,
+        327.4,
+        191.4,
+        86.2
+       ]
+      ]
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 14,
+     "answer": "Opossum",
+     "visit": 61
+    },
+    {
+     "id": "c6_18",
+     "file": "c6_18.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "12:01 AM",
+     "clock": "12:01:10",
+     "real": "2011-04-19T12:01:10",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        158.4,
+        328.7,
+        191.4,
+        84.9
+       ]
+      ],
+      [
+       [
+        "opossum",
+        168.6,
+        324.9,
+        166.0,
+        95.0
+       ]
+      ],
+      [
+       [
+        "opossum",
+        183.8,
+        326.2,
+        182.5,
+        91.2
+       ]
+      ]
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 15,
+     "answer": "Opossum",
+     "visit": 61
+    },
+    {
+     "id": "c6_19",
+     "file": "c6_19.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "12:01 AM",
+     "clock": "12:01:23",
+     "real": "2011-04-19T12:01:23",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        69.7,
+        318.6,
+        145.7,
+        102.7
+       ]
+      ],
+      [
+       [
+        "opossum",
+        72.2,
+        322.4,
+        122.9,
+        110.2
+       ]
+      ],
+      [
+       [
+        "opossum",
+        52.0,
+        319.9,
+        147.0,
+        115.3
+       ]
+      ]
+     ],
+     "clock_note": "camera stamp said 12:xx PM; infrared night photo, so 12:xx AM",
+     "order": 16,
+     "answer": "Opossum",
+     "visit": 61
+    },
+    {
+     "id": "c6_14",
+     "file": "c6_14.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "1:45 AM",
+     "clock": "01:45:19",
+     "real": "2011-04-19T01:45:19",
+     "labels": [
+      "rodent"
+     ],
+     "boxes": [
+      [
+       [
+        "rodent",
+        584.3,
+        349.0,
+        62.1,
+        54.5
+       ]
+      ],
+      [
+       [
+        "rodent",
+        591.8,
+        352.8,
+        36.7,
+        52.0
+       ]
+      ],
+      [
+       [
+        "rodent",
+        590.6,
+        355.3,
+        31.7,
+        38.0
+       ]
+      ]
+     ],
+     "order": 17,
+     "answer": "Mouse or rat",
+     "visit": 62
+    },
+    {
+     "id": "c6_15",
+     "file": "c6_15.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "3:02 AM",
+     "clock": "03:02:45",
+     "real": "2011-04-19T03:02:45",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        1.3,
+        379.4,
+        159.7,
+        171.1
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        0.0,
+        394.6,
+        129.3,
+        155.9
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        1.3,
+        408.6,
+        117.9,
+        196.4
+       ]
+      ]
+     ],
+     "order": 18,
+     "answer": "Raccoon",
+     "visit": 63
+    },
+    {
+     "id": "c6_16",
+     "file": "c6_16.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "8:55 AM",
+     "clock": "08:55:03",
+     "real": "2011-04-19T08:55:03",
+     "labels": [
+      "squirrel"
+     ],
+     "boxes": [
+      [
+       [
+        "squirrel",
+        0.0,
+        416.1,
+        87.4,
+        100.1
+       ]
+      ],
+      [
+       [
+        "squirrel",
+        3.8,
+        412.4,
+        74.8,
+        83.7
+       ]
+      ],
+      []
+     ],
+     "order": 19,
+     "answer": "Squirrel",
+     "visit": 64
+    },
+    {
+     "id": "c6_20",
+     "file": "c6_20.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 4,
+     "time": "11:22 PM",
+     "clock": "23:22:23",
+     "real": "2011-04-19T23:22:23",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        574.1,
+        276.7,
+        147.0,
+        98.9
+       ]
+      ],
+      [
+       [
+        "cat",
+        545.6,
+        254.0,
+        71.0,
+        106.4
+       ]
+      ],
+      [
+       [
+        "cat",
+        532.3,
+        250.1,
+        95.0,
+        105.2
+       ]
+      ]
+     ],
+     "order": 20,
+     "answer": "House cat",
+     "visit": 65
+    },
+    {
+     "id": "c6_21",
+     "file": "c6_21.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "3:34 AM",
+     "clock": "03:34:45",
+     "real": "2011-04-20T03:34:45",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        0.0,
+        399.7,
+        133.1,
+        164.8
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        7.6,
+        432.6,
+        130.5,
+        205.3
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        7.6,
+        501.1,
+        148.3,
+        218.6
+       ]
+      ]
+     ],
+     "order": 21,
+     "answer": "Raccoon",
+     "visit": 66
+    },
+    {
+     "id": "c6_22",
+     "file": "c6_22.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "7:40 PM",
+     "clock": "19:40:26",
+     "real": "2011-04-20T19:40:26",
+     "labels": [
+      "empty"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 22,
+     "answer": "Nothing",
+     "visit": null
+    },
+    {
+     "id": "c6_23",
+     "file": "c6_23.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 5,
+     "time": "9:05 PM",
+     "clock": "21:05:51",
+     "real": "2011-04-20T21:05:51",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        195.1,
+        278.0,
+        229.4,
+        216.7
+       ]
+      ],
+      [
+       [
+        "cat",
+        90.0,
+        309.7,
+        281.3,
+        121.7
+       ]
+      ],
+      [
+       [
+        "cat",
+        54.5,
+        294.5,
+        243.3,
+        122.9
+       ]
+      ]
+     ],
+     "order": 23,
+     "answer": "House cat",
+     "visit": 67
+    },
+    {
+     "id": "c6_24",
+     "file": "c6_24.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 6,
+     "time": "9:41 PM",
+     "clock": "21:41:05",
+     "real": "2011-04-21T21:41:05",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        266.1,
+        280.5,
+        160.9,
+        235.7
+       ]
+      ],
+      [
+       [
+        "cat",
+        130.5,
+        292.0,
+        268.7,
+        143.2
+       ]
+      ],
+      [
+       [
+        "cat",
+        46.9,
+        289.4,
+        256.0,
+        145.7
+       ]
+      ]
+     ],
+     "order": 24,
+     "answer": "House cat",
+     "visit": 68
+    },
+    {
+     "id": "c6_25",
+     "file": "c6_25.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "1:42 AM",
+     "clock": "01:42:14",
+     "real": "2011-04-22T01:42:14",
+     "labels": [
+      "rodent"
+     ],
+     "boxes": [
+      [
+       [
+        "rodent",
+        575.3,
+        354.1,
+        84.9,
+        52.0
+       ]
+      ],
+      [
+       [
+        "rodent",
+        593.1,
+        355.3,
+        76.0,
+        43.1
+       ]
+      ],
+      [
+       [
+        "rodent",
+        589.3,
+        355.3,
+        65.9,
+        38.0
+       ]
+      ]
+     ],
+     "order": 25,
+     "answer": "Mouse or rat",
+     "visit": 69
+    },
+    {
+     "id": "c6_26",
+     "file": "c6_26.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "3:18 AM",
+     "clock": "03:18:23",
+     "real": "2011-04-22T03:18:23",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        1.3,
+        383.2,
+        120.4,
+        154.6
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        2.5,
+        390.8,
+        204.1,
+        159.7
+       ]
+      ],
+      [
+       [
+        "raccoon",
+        0.0,
+        394.6,
+        173.6,
+        181.2
+       ]
+      ]
+     ],
+     "order": 26,
+     "answer": "Raccoon",
+     "visit": 70
+    },
+    {
+     "id": "c6_27",
+     "file": "c6_27.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "7:38 PM",
+     "clock": "19:38:30",
+     "real": "2011-04-22T19:38:30",
+     "labels": [
+      "empty"
+     ],
+     "boxes": [
+      [],
+      [],
+      []
+     ],
+     "order": 27,
+     "answer": "Nothing",
+     "visit": null
+    },
+    {
+     "id": "c6_28",
+     "file": "c6_28.jpg",
+     "frames": 2,
+     "fw": 1014,
+     "day": 7,
+     "time": "9:27 PM",
+     "clock": "21:27:27",
+     "real": "2011-04-22T21:27:27",
+     "labels": [
+      "cat"
+     ],
+     "boxes": [
+      [
+       [
+        "cat",
+        245.8,
+        295.7,
+        166.0,
+        187.6
+       ]
+      ],
+      [
+       [
+        "cat",
+        72.2,
+        290.7,
+        281.3,
+        153.4
+       ]
+      ]
+     ],
+     "order": 28,
+     "answer": "House cat",
+     "visit": 71
+    },
+    {
+     "id": "c6_29",
+     "file": "c6_29.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "10:54 PM",
+     "clock": "22:54:38",
+     "real": "2011-04-22T22:54:38",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        357.4,
+        337.6,
+        97.6,
+        126.7
+       ]
+      ],
+      [
+       [
+        "opossum",
+        329.5,
+        330.6,
+        99.5,
+        99.8
+       ]
+      ],
+      []
+     ],
+     "order": 29,
+     "answer": "Opossum",
+     "visit": 72
+    },
+    {
+     "id": "c6_30",
+     "file": "c6_30.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 7,
+     "time": "11:25 PM",
+     "clock": "23:25:19",
+     "real": "2011-04-22T23:25:19",
+     "labels": [
+      "opossum"
+     ],
+     "boxes": [
+      [
+       [
+        "opossum",
+        603.3,
+        313.5,
+        185.0,
+        62.1
+       ]
+      ],
+      [
+       [
+        "opossum",
+        690.7,
+        284.4,
+        97.6,
+        96.3
+       ]
+      ],
+      [
+       [
+        "opossum",
+        637.5,
+        281.8,
+        90.0,
+        77.3
+       ]
+      ]
+     ],
+     "order": 30,
+     "answer": "Opossum",
+     "visit": 73
+    },
+    {
+     "id": "c6_31",
+     "file": "c6_31.jpg",
+     "frames": 1,
+     "fw": 1014,
+     "day": 8,
+     "time": "5:37 AM",
+     "clock": "05:37:17",
+     "real": "2011-04-23T05:37:17",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        561.4,
+        262.8,
+        130.5,
+        173.6
+       ]
+      ]
+     ],
+     "order": 31,
+     "answer": "Raccoon",
+     "visit": 74
+    },
+    {
+     "id": "c6_32",
+     "file": "c6_32.jpg",
+     "frames": 3,
+     "fw": 1014,
+     "day": 8,
+     "time": "5:37 AM",
+     "clock": "05:37:22",
+     "real": "2011-04-23T05:37:22",
+     "labels": [
+      "raccoon"
+     ],
+     "boxes": [
+      [
+       [
+        "raccoon",
+        433.4,
+        617.7,
+        138.1,
+        102.0
+       ]
+      ],
+      [],
+      []
+     ],
+     "order": 32,
+     "answer": "Raccoon",
+     "visit": 74
+    }
+   ]
+  }
+ ],
+ "visits": [
+  {
+   "visit": 1,
+   "camera": 1,
+   "day": 3,
+   "time": "12:07 AM",
+   "animal": "Coyote",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_05"
+  },
+  {
+   "visit": 2,
+   "camera": 1,
+   "day": 3,
+   "time": "1:28 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_01"
+  },
+  {
+   "visit": 3,
+   "camera": 1,
+   "day": 3,
+   "time": "2:34 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_02"
+  },
+  {
+   "visit": 4,
+   "camera": 1,
+   "day": 3,
+   "time": "3:14 AM",
+   "animal": "House cat",
+   "kind": "Pet",
+   "triggers": 2,
+   "first": "c1_03"
+  },
+  {
+   "visit": 5,
+   "camera": 1,
+   "day": 4,
+   "time": "12:06 AM",
+   "animal": "Opossum",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c1_08"
+  },
+  {
+   "visit": 6,
+   "camera": 1,
+   "day": 4,
+   "time": "7:44 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c1_06"
+  },
+  {
+   "visit": 7,
+   "camera": 1,
+   "day": 4,
+   "time": "8:04 PM",
+   "animal": "Mouse or rat",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_10"
+  },
+  {
+   "visit": 8,
+   "camera": 1,
+   "day": 5,
+   "time": "12:26 AM",
+   "animal": "Opossum",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_13"
+  },
+  {
+   "visit": 9,
+   "camera": 1,
+   "day": 5,
+   "time": "6:14 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_11"
+  },
+  {
+   "visit": 10,
+   "camera": 1,
+   "day": 5,
+   "time": "10:30 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_12"
+  },
+  {
+   "visit": 11,
+   "camera": 1,
+   "day": 5,
+   "time": "8:27 PM",
+   "animal": "Bobcat",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_14"
+  },
+  {
+   "visit": 12,
+   "camera": 1,
+   "day": 5,
+   "time": "8:39 PM",
+   "animal": "Coyote",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c1_15"
+  },
+  {
+   "visit": 13,
+   "camera": 1,
+   "day": 6,
+   "time": "1:46 AM",
+   "animal": "Opossum",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_17"
+  },
+  {
+   "visit": 14,
+   "camera": 1,
+   "day": 6,
+   "time": "4:06 AM",
+   "animal": "Coyote",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_18"
+  },
+  {
+   "visit": 15,
+   "camera": 1,
+   "day": 6,
+   "time": "8:26 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c1_19"
+  },
+  {
+   "visit": 16,
+   "camera": 1,
+   "day": 7,
+   "time": "8:52 PM",
+   "animal": "Opossum",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_21"
+  },
+  {
+   "visit": 17,
+   "camera": 1,
+   "day": 8,
+   "time": "2:18 AM",
+   "animal": "Opossum",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_22"
+  },
+  {
+   "visit": 18,
+   "camera": 1,
+   "day": 8,
+   "time": "3:44 AM",
+   "animal": "Skunk",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_23"
+  },
+  {
+   "visit": 19,
+   "camera": 1,
+   "day": 8,
+   "time": "4:26 AM",
+   "animal": "Bobcat",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_24"
+  },
+  {
+   "visit": 20,
+   "camera": 1,
+   "day": 8,
+   "time": "8:33 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c1_25"
+  },
+  {
+   "visit": 21,
+   "camera": 1,
+   "day": 8,
+   "time": "10:57 AM",
+   "animal": "Bird",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c1_27"
+  },
+  {
+   "visit": 22,
+   "camera": 2,
+   "day": 1,
+   "time": "9:15 PM",
+   "animal": "Raccoon",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c2_01"
+  },
+  {
+   "visit": 23,
+   "camera": 2,
+   "day": 2,
+   "time": "12:05 AM",
+   "animal": "Raccoon",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c2_03"
+  },
+  {
+   "visit": 24,
+   "camera": 2,
+   "day": 3,
+   "time": "4:32 AM",
+   "animal": "Raccoon",
+   "kind": "Wild",
+   "triggers": 3,
+   "first": "c2_05"
+  },
+  {
+   "visit": 25,
+   "camera": 2,
+   "day": 3,
+   "time": "8:19 AM",
+   "animal": "Coyote",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c2_08"
+  },
+  {
+   "visit": 26,
+   "camera": 2,
+   "day": 3,
+   "time": "2:26 PM",
+   "animal": "House cat",
+   "kind": "Pet",
+   "triggers": 1,
+   "first": "c2_10"
+  },
+  {
+   "visit": 27,
+   "camera": 2,
+   "day": 4,
+   "time": "5:17 AM",
+   "animal": "Bobcat",
+   "kind": "Wild",
+   "triggers": 4,
+   "first": "c2_11"
+  },
+  {
+   "visit": 28,
+   "camera": 2,
+   "day": 4,
+   "time": "10:01 AM",
+   "animal": "Coyote",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c2_15"
+  },
+  {
+   "visit": 29,
+   "camera": 2,
+   "day": 4,
+   "time": "7:19 PM",
+   "animal": "Coyote",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c2_17"
+  },
+  {
+   "visit": 30,
+   "camera": 2,
+   "day": 5,
+   "time": "12:25 PM",
+   "animal": "Bobcat",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c2_18"
+  },
+  {
+   "visit": 31,
+   "camera": 2,
+   "day": 6,
+   "time": "12:08 AM",
+   "animal": "Opossum",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c2_20"
+  },
+  {
+   "visit": 32,
+   "camera": 2,
+   "day": 7,
+   "time": "11:49 AM",
+   "animal": "Squirrel",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c2_21"
+  },
+  {
+   "visit": 33,
+   "camera": 3,
+   "day": 3,
+   "time": "8:31 AM",
+   "animal": "Bird",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c3_03"
+  },
+  {
+   "visit": 34,
+   "camera": 3,
+   "day": 4,
+   "time": "9:13 AM",
+   "animal": "Coyote",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c3_05"
+  },
+  {
+   "visit": 35,
+   "camera": 3,
+   "day": 5,
+   "time": "6:06 AM",
+   "animal": "Bird",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c3_06"
+  },
+  {
+   "visit": 36,
+   "camera": 3,
+   "day": 6,
+   "time": "12:34 AM",
+   "animal": "Fox",
+   "kind": "Wild",
+   "triggers": 9,
+   "first": "c3_25"
+  },
+  {
+   "visit": 37,
+   "camera": 3,
+   "day": 6,
+   "time": "7:00 AM",
+   "animal": "Bobcat",
+   "kind": "Wild",
+   "triggers": 16,
+   "first": "c3_07"
+  },
+  {
+   "visit": 38,
+   "camera": 3,
+   "day": 6,
+   "time": "7:21 AM",
+   "animal": "Bird",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c3_23"
+  },
+  {
+   "visit": 39,
+   "camera": 3,
+   "day": 7,
+   "time": "11:40 AM",
+   "animal": "Bird",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c3_35"
+  },
+  {
+   "visit": 40,
+   "camera": 4,
+   "day": 6,
+   "time": "6:11 PM",
+   "animal": "Deer",
+   "kind": "Wild",
+   "triggers": 4,
+   "first": "c4_01"
+  },
+  {
+   "visit": 41,
+   "camera": 4,
+   "day": 7,
+   "time": "3:35 AM",
+   "animal": "Mountain lion",
+   "kind": "Wild",
+   "triggers": 3,
+   "first": "c4_05"
+  },
+  {
+   "visit": 42,
+   "camera": 5,
+   "day": 1,
+   "time": "12:32 AM",
+   "animal": "Bobcat",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c5_01"
+  },
+  {
+   "visit": 43,
+   "camera": 5,
+   "day": 2,
+   "time": "7:24 AM",
+   "animal": "Bird",
+   "kind": "Wild",
+   "triggers": 3,
+   "first": "c5_03"
+  },
+  {
+   "visit": 44,
+   "camera": 5,
+   "day": 2,
+   "time": "7:30 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c5_06"
+  },
+  {
+   "visit": 45,
+   "camera": 5,
+   "day": 2,
+   "time": "9:52 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c5_07"
+  },
+  {
+   "visit": 46,
+   "camera": 5,
+   "day": 2,
+   "time": "12:04 PM",
+   "animal": "Bird",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c5_09"
+  },
+  {
+   "visit": 47,
+   "camera": 5,
+   "day": 3,
+   "time": "12:56 AM",
+   "animal": "Mouse or rat",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c5_12"
+  },
+  {
+   "visit": 48,
+   "camera": 5,
+   "day": 3,
+   "time": "9:36 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c5_10"
+  },
+  {
+   "visit": 49,
+   "camera": 5,
+   "day": 3,
+   "time": "10:09 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c5_11"
+  },
+  {
+   "visit": 50,
+   "camera": 5,
+   "day": 4,
+   "time": "5:32 AM",
+   "animal": "Bobcat",
+   "kind": "Wild",
+   "triggers": 3,
+   "first": "c5_13"
+  },
+  {
+   "visit": 51,
+   "camera": 5,
+   "day": 5,
+   "time": "7:00 AM",
+   "animal": "Coyote",
+   "kind": "Wild",
+   "triggers": 7,
+   "first": "c5_16"
+  },
+  {
+   "visit": 52,
+   "camera": 5,
+   "day": 7,
+   "time": "11:26 AM",
+   "animal": "Rabbit",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c5_24"
+  },
+  {
+   "visit": 53,
+   "camera": 5,
+   "day": 7,
+   "time": "2:28 PM",
+   "animal": "Bird",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c5_26"
+  },
+  {
+   "visit": 54,
+   "camera": 5,
+   "day": 8,
+   "time": "8:26 AM",
+   "animal": "Coyote",
+   "kind": "Wild",
+   "triggers": 3,
+   "first": "c5_27"
+  },
+  {
+   "visit": 55,
+   "camera": 6,
+   "day": 1,
+   "time": "12:28 AM",
+   "animal": "Opossum",
+   "kind": "Wild",
+   "triggers": 3,
+   "first": "c6_01"
+  },
+  {
+   "visit": 56,
+   "camera": 6,
+   "day": 1,
+   "time": "10:20 PM",
+   "animal": "House cat",
+   "kind": "Pet",
+   "triggers": 1,
+   "first": "c6_04"
+  },
+  {
+   "visit": 57,
+   "camera": 6,
+   "day": 2,
+   "time": "5:11 AM",
+   "animal": "House cat",
+   "kind": "Pet",
+   "triggers": 1,
+   "first": "c6_05"
+  },
+  {
+   "visit": 58,
+   "camera": 6,
+   "day": 2,
+   "time": "9:20 PM",
+   "animal": "House cat",
+   "kind": "Pet",
+   "triggers": 2,
+   "first": "c6_06"
+  },
+  {
+   "visit": 59,
+   "camera": 6,
+   "day": 3,
+   "time": "5:35 AM",
+   "animal": "Raccoon",
+   "kind": "Wild",
+   "triggers": 4,
+   "first": "c6_08"
+  },
+  {
+   "visit": 60,
+   "camera": 6,
+   "day": 3,
+   "time": "10:26 PM",
+   "animal": "House cat",
+   "kind": "Pet",
+   "triggers": 1,
+   "first": "c6_13"
+  },
+  {
+   "visit": 61,
+   "camera": 6,
+   "day": 4,
+   "time": "12:01 AM",
+   "animal": "Opossum",
+   "kind": "Wild",
+   "triggers": 3,
+   "first": "c6_17"
+  },
+  {
+   "visit": 62,
+   "camera": 6,
+   "day": 4,
+   "time": "1:45 AM",
+   "animal": "Mouse or rat",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c6_14"
+  },
+  {
+   "visit": 63,
+   "camera": 6,
+   "day": 4,
+   "time": "3:02 AM",
+   "animal": "Raccoon",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c6_15"
+  },
+  {
+   "visit": 64,
+   "camera": 6,
+   "day": 4,
+   "time": "8:55 AM",
+   "animal": "Squirrel",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c6_16"
+  },
+  {
+   "visit": 65,
+   "camera": 6,
+   "day": 4,
+   "time": "11:22 PM",
+   "animal": "House cat",
+   "kind": "Pet",
+   "triggers": 1,
+   "first": "c6_20"
+  },
+  {
+   "visit": 66,
+   "camera": 6,
+   "day": 5,
+   "time": "3:34 AM",
+   "animal": "Raccoon",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c6_21"
+  },
+  {
+   "visit": 67,
+   "camera": 6,
+   "day": 5,
+   "time": "9:05 PM",
+   "animal": "House cat",
+   "kind": "Pet",
+   "triggers": 1,
+   "first": "c6_23"
+  },
+  {
+   "visit": 68,
+   "camera": 6,
+   "day": 6,
+   "time": "9:41 PM",
+   "animal": "House cat",
+   "kind": "Pet",
+   "triggers": 1,
+   "first": "c6_24"
+  },
+  {
+   "visit": 69,
+   "camera": 6,
+   "day": 7,
+   "time": "1:42 AM",
+   "animal": "Mouse or rat",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c6_25"
+  },
+  {
+   "visit": 70,
+   "camera": 6,
+   "day": 7,
+   "time": "3:18 AM",
+   "animal": "Raccoon",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c6_26"
+  },
+  {
+   "visit": 71,
+   "camera": 6,
+   "day": 7,
+   "time": "9:27 PM",
+   "animal": "House cat",
+   "kind": "Pet",
+   "triggers": 1,
+   "first": "c6_28"
+  },
+  {
+   "visit": 72,
+   "camera": 6,
+   "day": 7,
+   "time": "10:54 PM",
+   "animal": "Opossum",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c6_29"
+  },
+  {
+   "visit": 73,
+   "camera": 6,
+   "day": 7,
+   "time": "11:25 PM",
+   "animal": "Opossum",
+   "kind": "Wild",
+   "triggers": 1,
+   "first": "c6_30"
+  },
+  {
+   "visit": 74,
+   "camera": 6,
+   "day": 8,
+   "time": "5:37 AM",
+   "animal": "Raccoon",
+   "kind": "Wild",
+   "triggers": 2,
+   "first": "c6_31"
+  }
+ ],
+ "answer_names": {
+  "opossum": "Opossum",
+  "coyote": "Coyote",
+  "rabbit": "Rabbit",
+  "deer": "Deer",
+  "raccoon": "Raccoon",
+  "bird": "Bird",
+  "bobcat": "Bobcat",
+  "cat": "House cat",
+  "dog": "Dog",
+  "squirrel": "Squirrel",
+  "rodent": "Mouse or rat",
+  "fox": "Fox",
+  "skunk": "Skunk",
+  "mountain_lion": "Mountain lion",
+  "empty": "Nothing"
+ }
+}
